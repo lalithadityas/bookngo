@@ -1,15 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --color-cinema-950: #0B0F17;
-  --color-cinema-900: #111827;
-  --color-cinema-800: #1F2937;
-  --color-cinema-700: #374151;
-  --color-cinema-600: #4B5563;
+  --color-cinema-950: #060608;
+  --color-cinema-900: #0F1015;
+  --color-cinema-800: #161820;
+  --color-cinema-700: #242632;
+  --color-cinema-600: #64697D;
   --color-brand-primary: #E50914;
-  --color-brand-hover: #DC2626;
+  --color-brand-hover: #FF2A36;
   --color-brand-muted: #991B1B;
-  --color-accent-gold: #F59E0B;
+  --font-display: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-metadata: 'JetBrains Mono', monospace;
 }
 
 :root {
@@ -18,8 +21,8 @@
 
 body {
   margin: 0;
-  background-color: #0b0f17;
-  color: #f9fafb;
+  background-color: #060608;
+  color: #ffffff;
   font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
@@ -27,7 +30,41 @@ body {
 }
 
 h1, h2, h3, .font-heading {
-  font-family: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.font-metadata {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+.cinema-transition {
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hero-progress-fill {
+  animation-duration: 7s;
+  animation-fill-mode: both;
+  animation-timing-function: linear;
+}
+
+@keyframes hero-progress {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes checkmark-draw {
+  from {
+    stroke-dashoffset: 40;
+    opacity: 0.25;
+  }
+  to {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
 }
 
 @keyframes hero-fade {
@@ -46,14 +83,14 @@ h1, h2, h3, .font-heading {
 }
 
 ::-webkit-scrollbar-track {
-  background: #0b0f17;
+  background: #060608;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #1f2937;
-  border-radius: 4px;
+  background: #242632;
+  border-radius: 999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #374151;
+  background: #383b4a;
 }
