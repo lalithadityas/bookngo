@@ -1,0 +1,516 @@
+[
+  {
+    "theatreId": "b1000000-0000-0000-0000-000000000001",
+    "name": "INOX: Laila Mall",
+    "address": "Laila Mall, MG Road, Governorpet",
+    "city": "Vijayawada",
+    "locationMetadata": {
+      "area": "Governorpet",
+      "pincode": "520002",
+      "sourceClassification": "VERIFIED"
+    },
+    "status": "ACTIVE",
+    "screens": [
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000001",
+        "name": "Screen 1",
+        "screenFormat": "2D",
+        "totalSeats": 320,
+        "configuration": {
+          "projection": "Laser 2K",
+          "sound": "Dolby Atmos",
+          "capacityClassification": "MODELED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000002",
+        "name": "Screen 2",
+        "screenFormat": "2D",
+        "totalSeats": 320,
+        "configuration": {
+          "projection": "Laser 2K",
+          "sound": "Dolby Atmos",
+          "capacityClassification": "MODELED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000003",
+        "name": "Screen 3",
+        "screenFormat": "2D",
+        "totalSeats": 319,
+        "configuration": {
+          "projection": "Laser 2K",
+          "sound": "Dolby Atmos",
+          "capacityClassification": "MODELED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "name": "Cinepolis: PVP Square Mall",
+    "address": "PVP Square Mall, MG Road, Sidhartha Nagar",
+    "city": "Vijayawada",
+    "locationMetadata": {
+      "area": "Sidhartha Nagar",
+      "pincode": "520010",
+      "sourceClassification": "VERIFIED"
+    },
+    "status": "ACTIVE",
+    "screens": [
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000004",
+        "name": "Screen 1",
+        "screenFormat": "2D",
+        "totalSeats": 224,
+        "configuration": {
+          "capacityClassification": "VERIFIED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000005",
+        "name": "Screen 2",
+        "screenFormat": "2D",
+        "totalSeats": 278,
+        "configuration": {
+          "capacityClassification": "VERIFIED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000006",
+        "name": "Screen 3",
+        "screenFormat": "2D",
+        "totalSeats": 203,
+        "configuration": {
+          "capacityClassification": "VERIFIED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000007",
+        "name": "Screen 4",
+        "screenFormat": "2D",
+        "totalSeats": 138,
+        "configuration": {
+          "capacityClassification": "VERIFIED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000008",
+        "name": "Screen 5",
+        "screenFormat": "2D",
+        "totalSeats": 226,
+        "configuration": {
+          "capacityClassification": "VERIFIED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000009",
+        "name": "Screen 6",
+        "screenFormat": "2D",
+        "totalSeats": 197,
+        "configuration": {
+          "capacityClassification": "VERIFIED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "theatreId": "b1000000-0000-0000-0000-000000000003",
+    "name": "Cinepolis: Power One Mall",
+    "address": "Power One Mall, Bandar Road, Auto Nagar",
+    "city": "Vijayawada",
+    "locationMetadata": {
+      "area": "Auto Nagar",
+      "pincode": "520007",
+      "sourceClassification": "VERIFIED"
+    },
+    "status": "ACTIVE",
+    "screens": [
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000010",
+        "name": "Screen 1",
+        "screenFormat": "2D",
+        "totalSeats": 166,
+        "configuration": {
+          "capacityClassification": "VERIFIED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000011",
+        "name": "Screen 2",
+        "screenFormat": "2D",
+        "totalSeats": 293,
+        "configuration": {
+          "capacityClassification": "VERIFIED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000012",
+        "name": "Screen 3",
+        "screenFormat": "2D",
+        "totalSeats": 168,
+        "configuration": {
+          "capacityClassification": "VERIFIED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000013",
+        "name": "Screen 4",
+        "screenFormat": "2D",
+        "totalSeats": 160,
+        "configuration": {
+          "capacityClassification": "VERIFIED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "theatreId": "b1000000-0000-0000-0000-000000000004",
+    "name": "INOX: LEPL Icon",
+    "address": "3rd Floor, LEPL Icon, Benz Circle, Patamata",
+    "city": "Vijayawada",
+    "locationMetadata": {
+      "area": "Patamata",
+      "pincode": "520010",
+      "sourceClassification": "VERIFIED"
+    },
+    "status": "ACTIVE",
+    "screens": [
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000014",
+        "name": "Screen 1",
+        "screenFormat": "2D",
+        "totalSeats": 310,
+        "configuration": {
+          "capacityClassification": "MODELED_SCREEN_CAPACITY",
+          "note": "Modeled from 1198 total; conflicts with 1223 report"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000015",
+        "name": "Screen 2",
+        "screenFormat": "2D",
+        "totalSeats": 310,
+        "configuration": {
+          "capacityClassification": "MODELED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000016",
+        "name": "Screen 3",
+        "screenFormat": "2D",
+        "totalSeats": 290,
+        "configuration": {
+          "capacityClassification": "MODELED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000017",
+        "name": "Screen 4",
+        "screenFormat": "2D",
+        "totalSeats": 288,
+        "configuration": {
+          "capacityClassification": "MODELED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "theatreId": "b1000000-0000-0000-0000-000000000005",
+    "name": "PVR Ripples",
+    "address": "Ripples Mall, MG Road, Governorpet",
+    "city": "Vijayawada",
+    "locationMetadata": {
+      "area": "Governorpet",
+      "pincode": "520002",
+      "sourceClassification": "VERIFIED"
+    },
+    "status": "ACTIVE",
+    "screens": [
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000018",
+        "name": "Audi 1",
+        "screenFormat": "2D",
+        "totalSeats": 270,
+        "configuration": {
+          "capacityClassification": "VERIFIED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000019",
+        "name": "Audi 2",
+        "screenFormat": "2D",
+        "totalSeats": 271,
+        "configuration": {
+          "capacityClassification": "VERIFIED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000020",
+        "name": "Audi 3",
+        "screenFormat": "2D",
+        "totalSeats": 203,
+        "configuration": {
+          "capacityClassification": "VERIFIED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000021",
+        "name": "Audi 4",
+        "screenFormat": "2D",
+        "totalSeats": 204,
+        "configuration": {
+          "capacityClassification": "VERIFIED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "theatreId": "b1000000-0000-0000-0000-000000000006",
+    "name": "INOX: Urvasi Complex",
+    "address": "Urvasi Complex, Samba Murthy Road, Gandhi Nagar",
+    "city": "Vijayawada",
+    "locationMetadata": {
+      "area": "Gandhi Nagar",
+      "pincode": "520003",
+      "sourceClassification": "VERIFIED"
+    },
+    "status": "ACTIVE",
+    "screens": [
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000022",
+        "name": "Screen 1",
+        "screenFormat": "2D",
+        "totalSeats": 380,
+        "configuration": {
+          "capacityClassification": "MODELED_SCREEN_CAPACITY",
+          "note": "Modeled from 1103 verified total; active 3 screens vs 4 historical"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000023",
+        "name": "Screen 2",
+        "screenFormat": "2D",
+        "totalSeats": 365,
+        "configuration": {
+          "capacityClassification": "MODELED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000024",
+        "name": "Screen 3",
+        "screenFormat": "2D",
+        "totalSeats": 358,
+        "configuration": {
+          "capacityClassification": "MODELED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "theatreId": "b1000000-0000-0000-0000-000000000007",
+    "name": "G3 Raj Yuvraj",
+    "address": "Samba Murthy Road, Gandhi Nagar",
+    "city": "Vijayawada",
+    "locationMetadata": {
+      "area": "Gandhi Nagar",
+      "pincode": "520003",
+      "sourceClassification": "VERIFIED"
+    },
+    "status": "ACTIVE",
+    "screens": [
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000025",
+        "name": "Screen 1 - Raj",
+        "screenFormat": "2D",
+        "totalSeats": 436,
+        "configuration": {
+          "capacityClassification": "VERIFIED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000026",
+        "name": "Screen 2 - Yuvraj",
+        "screenFormat": "2D",
+        "totalSeats": 320,
+        "configuration": {
+          "capacityClassification": "VERIFIED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "theatreId": "b1000000-0000-0000-0000-000000000008",
+    "name": "Swarna Multiplex",
+    "address": "Governorpet, Prakasam Road",
+    "city": "Vijayawada",
+    "locationMetadata": {
+      "area": "Governorpet",
+      "pincode": "520002",
+      "sourceClassification": "VERIFIED"
+    },
+    "status": "ACTIVE",
+    "screens": [
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000027",
+        "name": "Screen 1",
+        "screenFormat": "2D",
+        "totalSeats": 420,
+        "configuration": {
+          "capacityClassification": "VERIFIED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000028",
+        "name": "Screen 2",
+        "screenFormat": "2D",
+        "totalSeats": 322,
+        "configuration": {
+          "capacityClassification": "VERIFIED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000029",
+        "name": "Screen 3",
+        "screenFormat": "2D",
+        "totalSeats": 276,
+        "configuration": {
+          "capacityClassification": "VERIFIED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "theatreId": "b1000000-0000-0000-0000-000000000009",
+    "name": "ABR Cinemas Neo Screen X",
+    "address": "Elevate Centini Mall, Pune-Machilipatnam Highway, Kanuru",
+    "city": "Vijayawada",
+    "locationMetadata": {
+      "area": "Kanuru",
+      "pincode": "520007",
+      "sourceClassification": "VERIFIED"
+    },
+    "status": "ACTIVE",
+    "screens": [
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000030",
+        "name": "Screen 1 - Neo Screen X",
+        "screenFormat": "4K Laser Dolby Atmos",
+        "totalSeats": 350,
+        "configuration": {
+          "projection": "Christie 4K Laser",
+          "sound": "Dolby Atmos",
+          "capacityClassification": "MODELED_SCREEN_CAPACITY",
+          "note": "Modeled representation of active screening track 1 (Neo Screen)"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000031",
+        "name": "Screen 2",
+        "screenFormat": "2D",
+        "totalSeats": 250,
+        "configuration": {
+          "projection": "Laser 2K",
+          "sound": "Dolby 7.1",
+          "capacityClassification": "MODELED_SCREEN_CAPACITY",
+          "note": "Modeled representation of active screening track 2"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000032",
+        "name": "Screen 3",
+        "screenFormat": "2D",
+        "totalSeats": 200,
+        "configuration": {
+          "projection": "Laser 2K",
+          "sound": "Dolby 7.1",
+          "capacityClassification": "MODELED_SCREEN_CAPACITY",
+          "note": "Modeled representation of active screening track 3"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000033",
+        "name": "Screen 4",
+        "screenFormat": "2D",
+        "totalSeats": 200,
+        "configuration": {
+          "projection": "Laser 2K",
+          "sound": "Dolby 7.1",
+          "capacityClassification": "MODELED_SCREEN_CAPACITY",
+          "note": "Modeled representation of active screening track 4"
+        },
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "theatreId": "b1000000-0000-0000-0000-000000000010",
+    "name": "Ram Cinemas, Gunadala",
+    "address": "Ramavarappadu Road, Gunadala",
+    "city": "Vijayawada",
+    "locationMetadata": {
+      "area": "Gunadala",
+      "pincode": "520004",
+      "sourceClassification": "VERIFIED"
+    },
+    "status": "ACTIVE",
+    "screens": [
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000034",
+        "name": "Screen 1",
+        "screenFormat": "4K Dolby Atmos",
+        "totalSeats": 340,
+        "configuration": {
+          "projection": "4K Digital Laser",
+          "sound": "Dolby Atmos",
+          "capacityClassification": "MODELED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "screenId": "c1000000-0000-0000-0000-000000000035",
+        "name": "Screen 2",
+        "screenFormat": "2D Dolby 7.1",
+        "totalSeats": 260,
+        "configuration": {
+          "projection": "2K Digital",
+          "sound": "Dolby 7.1",
+          "capacityClassification": "MODELED_SCREEN_CAPACITY"
+        },
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

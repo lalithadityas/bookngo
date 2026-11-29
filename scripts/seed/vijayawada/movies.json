@@ -1,0 +1,217 @@
+[
+  {
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "title": "Mandaadi",
+    "description": "A skilled fishing community leader and former boat racer is forced back into a high-stakes traditional boat race and a rivalry with his former friend.",
+    "language": "Telugu",
+    "genres": ["Action", "Drama", "Sports"],
+    "durationMinutes": 154,
+    "releaseDate": "2026-09-10",
+    "posterReference": null,
+    "metadata": {
+      "director": "Mathimaran Pugazhendhi",
+      "cast": ["Soori", "Suhas", "Mahima Nambiar", "Sathyaraj"],
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME"
+    },
+    "status": "ACTIVE"
+  },
+  {
+    "movieId": "a1000000-0000-0000-0000-000000000002",
+    "title": "Irumudi",
+    "description": "An emotional action drama centering on a devout Ayyappa devotee and his deep bond and trials with his daughter.",
+    "language": "Telugu",
+    "genres": ["Action", "Drama", "Family"],
+    "durationMinutes": 145,
+    "releaseDate": "2026-08-21",
+    "posterReference": null,
+    "metadata": {
+      "director": "Shiva Nirvana",
+      "cast": ["Ravi Teja", "Priya Bhavani Shankar"],
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME"
+    },
+    "status": "ACTIVE"
+  },
+  {
+    "movieId": "a1000000-0000-0000-0000-000000000003",
+    "title": "Mahendragiri Varahi",
+    "description": "A YouTuber investigates mysterious deaths connected to the Mahendragiri dynasty and an ancient curse attributed to the goddess Varahi.",
+    "language": "Telugu",
+    "genres": ["Action", "Adventure", "Thriller"],
+    "durationMinutes": 154,
+    "releaseDate": "2026-09-10",
+    "posterReference": null,
+    "metadata": {
+      "director": "Santhossh Jagarlapudi",
+      "cast": ["Sumanth", "Aishwarya Rajesh"],
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME"
+    },
+    "status": "ACTIVE"
+  },
+  {
+    "movieId": "a1000000-0000-0000-0000-000000000004",
+    "title": "Bethlehem Kudumba Unit",
+    "description": "A vibrant romantic comedy following interpersonal relationships, community dynamics, and family reconciliations.",
+    "language": "Telugu",
+    "genres": ["Comedy", "Drama", "Romance"],
+    "durationMinutes": 155,
+    "releaseDate": "2026-08-21",
+    "posterReference": null,
+    "metadata": {
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME"
+    },
+    "status": "ACTIVE"
+  },
+  {
+    "movieId": "a1000000-0000-0000-0000-000000000005",
+    "title": "Happy Journey",
+    "description": "Seven women from diverse walks of life win a European tour that turns into a transformative voyage of self-discovery and bonding.",
+    "language": "Telugu",
+    "genres": ["Adventure", "Comedy", "Drama"],
+    "durationMinutes": 121,
+    "releaseDate": "2026-09-18",
+    "posterReference": null,
+    "metadata": {
+      "director": "Abhiramm Naidu",
+      "cast": ["Annapurnamma", "Aamani", "Jhansi", "Payal Radhakrishna"],
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME"
+    },
+    "status": "ACTIVE"
+  },
+  {
+    "movieId": "a1000000-0000-0000-0000-000000000006",
+    "title": "Resident Evil",
+    "description": "Survivors navigate horrific bio-organic weapon outbreaks in a desperate fight for survival.",
+    "language": "Telugu",
+    "genres": ["Action", "Sci-Fi", "Horror"],
+    "durationMinutes": 105,
+    "releaseDate": "2026-09-18",
+    "posterReference": null,
+    "metadata": {
+      "dubbed": true,
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME"
+    },
+    "status": "ACTIVE"
+  },
+  {
+    "movieId": "a1000000-0000-0000-0000-000000000007",
+    "title": "Epic - First Semester",
+    "description": "Two Indian students experience university life, romantic complications, and identity in London.",
+    "language": "Telugu",
+    "genres": ["Comedy", "Drama"],
+    "durationMinutes": 135,
+    "releaseDate": "2026-09-11",
+    "posterReference": null,
+    "metadata": {
+      "director": "Aditya Haasan",
+      "cast": ["Anand Deverakonda", "Vaishnavi Chaitanya"],
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME"
+    },
+    "status": "ACTIVE"
+  },
+  {
+    "movieId": "a1000000-0000-0000-0000-000000000008",
+    "title": "Secret Soldier",
+    "description": "Two close friends become entangled in a national security crisis involving a missing rocket launch code and counter-espionage.",
+    "language": "Telugu",
+    "genres": ["Action", "Thriller"],
+    "durationMinutes": 118,
+    "releaseDate": "2026-09-18",
+    "posterReference": null,
+    "metadata": {
+      "director": "Akki Viswanadha Reddy",
+      "cast": ["Nihal Kodhaty", "Surya Srinivas", "Harshitha Bandlamuri"],
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME"
+    },
+    "status": "ACTIVE"
+  },
+  {
+    "movieId": "a1000000-0000-0000-0000-000000000009",
+    "title": "Kaagitham Padavalu",
+    "description": "A youthful romantic drama inspired by true events, tracing emotional milestones and heartfelt choices.",
+    "language": "Telugu",
+    "genres": ["Drama", "Romance"],
+    "durationMinutes": 139,
+    "releaseDate": "2026-09-18",
+    "posterReference": null,
+    "metadata": {
+      "director": "MGR Thukaram",
+      "cast": ["Vardhan Gurrala", "Krishna Priya"],
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME"
+    },
+    "status": "ACTIVE"
+  },
+  {
+    "movieId": "a1000000-0000-0000-0000-000000000010",
+    "title": "Pithapuramlo Ala Modalaindi",
+    "description": "A family action drama portraying rural community politics, emotional ties, and heroic standoffs.",
+    "language": "Telugu",
+    "genres": ["Action", "Drama", "Family"],
+    "durationMinutes": 119,
+    "releaseDate": "2026-09-18",
+    "posterReference": null,
+    "metadata": {
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME"
+    },
+    "status": "ACTIVE"
+  },
+  {
+    "movieId": "a1000000-0000-0000-0000-000000000011",
+    "title": "Immortal",
+    "description": "A young tenant uncovers a terrifying tribal myth and a sinister supernatural entity haunting his apartment.",
+    "language": "Telugu",
+    "genres": ["Horror", "Fantasy", "Thriller"],
+    "durationMinutes": 130,
+    "releaseDate": "2026-09-03",
+    "posterReference": null,
+    "metadata": {
+      "director": "Mariyappan Chinna",
+      "cast": ["G.V. Prakash Kumar", "Kayadu Lohar"],
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME"
+    },
+    "status": "ACTIVE"
+  },
+  {
+    "movieId": "a1000000-0000-0000-0000-000000000012",
+    "title": "Mirzapur: The Movie",
+    "description": "An intense theatrical expansion tracing crime rivalries, vengeance, and dynasty warfare in the Purvanchal heartland.",
+    "language": "Hindi",
+    "genres": ["Action", "Crime", "Thriller"],
+    "durationMinutes": 140,
+    "releaseDate": "2026-09-04",
+    "posterReference": null,
+    "metadata": {
+      "director": "Gurmmeet Singh",
+      "cast": ["Pankaj Tripathi", "Ali Fazal", "Divyenndu"],
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME"
+    },
+    "status": "ACTIVE"
+  },
+  {
+    "movieId": "a1000000-0000-0000-0000-000000000013",
+    "title": "Hanuman Ansh",
+    "description": "A mythological action tale inspired by legends of devotion, extraordinary courage, and cosmic battles.",
+    "language": "Hindi",
+    "genres": ["Action", "Fantasy", "Mythological"],
+    "durationMinutes": 135,
+    "releaseDate": "2026-08-07",
+    "posterReference": null,
+    "metadata": {
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME"
+    },
+    "status": "ACTIVE"
+  },
+  {
+    "movieId": "a1000000-0000-0000-0000-000000000014",
+    "title": "Okka Chuputho",
+    "description": "A tender romantic journey celebrating serendipity, contemporary youthful passions, and emotional dilemmas.",
+    "language": "Telugu",
+    "genres": ["Drama", "Romance"],
+    "durationMinutes": 125,
+    "releaseDate": "2026-09-18",
+    "posterReference": null,
+    "metadata": {
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME"
+    },
+    "status": "ACTIVE"
+  }
+]

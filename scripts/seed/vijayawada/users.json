@@ -1,0 +1,122 @@
+[
+  {
+    "userId": "e1000000-0000-0000-0000-000000000000",
+    "fullName": "BookNGo Administrator",
+    "phoneNumber": "+919800000000",
+    "email": "admin@bookngo.local",
+    "role": "ADMIN",
+    "passwordHash": "$2a$10$ugd9.k/.L8Cu2frqFk5gcOYRE8YmXyQ9mhRtEXWz8NYHnjTdAuV2W",
+    "accountStatus": "ACTIVE",
+    "theatreName": null
+  },
+  {
+    "userId": "e1000000-0000-0000-0000-000000000001",
+    "fullName": "INOX Laila Operator",
+    "phoneNumber": "+919800000001",
+    "email": "operator.laila@bookngo.local",
+    "role": "THEATRE_OPERATOR",
+    "passwordHash": "$2a$10$HdFQA2W3u.tqKpammo7iIu3mTBkSVS2zAwe9QnnBCtxVh3zQ9E3r.",
+    "accountStatus": "ACTIVE",
+    "theatreName": "INOX: Laila Mall",
+    "theatreId": "b1000000-0000-0000-0000-000000000001"
+  },
+  {
+    "userId": "e1000000-0000-0000-0000-000000000002",
+    "fullName": "Cinepolis PVP Operator",
+    "phoneNumber": "+919800000002",
+    "email": "operator.pvp@bookngo.local",
+    "role": "THEATRE_OPERATOR",
+    "passwordHash": "$2a$10$HdFQA2W3u.tqKpammo7iIu3mTBkSVS2zAwe9QnnBCtxVh3zQ9E3r.",
+    "accountStatus": "ACTIVE",
+    "theatreName": "Cinepolis: PVP Square Mall",
+    "theatreId": "b1000000-0000-0000-0000-000000000002"
+  },
+  {
+    "userId": "e1000000-0000-0000-0000-000000000003",
+    "fullName": "Cinepolis Power One Operator",
+    "phoneNumber": "+919800000003",
+    "email": "operator.powerone@bookngo.local",
+    "role": "THEATRE_OPERATOR",
+    "passwordHash": "$2a$10$HdFQA2W3u.tqKpammo7iIu3mTBkSVS2zAwe9QnnBCtxVh3zQ9E3r.",
+    "accountStatus": "ACTIVE",
+    "theatreName": "Cinepolis: Power One Mall",
+    "theatreId": "b1000000-0000-0000-0000-000000000003"
+  },
+  {
+    "userId": "e1000000-0000-0000-0000-000000000004",
+    "fullName": "INOX LEPL Icon Operator",
+    "phoneNumber": "+919800000004",
+    "email": "operator.leplicon@bookngo.local",
+    "role": "THEATRE_OPERATOR",
+    "passwordHash": "$2a$10$HdFQA2W3u.tqKpammo7iIu3mTBkSVS2zAwe9QnnBCtxVh3zQ9E3r.",
+    "accountStatus": "ACTIVE",
+    "theatreName": "INOX: LEPL Icon",
+    "theatreId": "b1000000-0000-0000-0000-000000000004"
+  },
+  {
+    "userId": "e1000000-0000-0000-0000-000000000005",
+    "fullName": "PVR Ripples Operator",
+    "phoneNumber": "+919800000005",
+    "email": "operator.ripples@bookngo.local",
+    "role": "THEATRE_OPERATOR",
+    "passwordHash": "$2a$10$HdFQA2W3u.tqKpammo7iIu3mTBkSVS2zAwe9QnnBCtxVh3zQ9E3r.",
+    "accountStatus": "ACTIVE",
+    "theatreName": "PVR Ripples",
+    "theatreId": "b1000000-0000-0000-0000-000000000005"
+  },
+  {
+    "userId": "e1000000-0000-0000-0000-000000000006",
+    "fullName": "INOX Urvasi Operator",
+    "phoneNumber": "+919800000006",
+    "email": "operator.urvasi@bookngo.local",
+    "role": "THEATRE_OPERATOR",
+    "passwordHash": "$2a$10$HdFQA2W3u.tqKpammo7iIu3mTBkSVS2zAwe9QnnBCtxVh3zQ9E3r.",
+    "accountStatus": "ACTIVE",
+    "theatreName": "INOX: Urvasi Complex",
+    "theatreId": "b1000000-0000-0000-0000-000000000006"
+  },
+  {
+    "userId": "e1000000-0000-0000-0000-000000000007",
+    "fullName": "G3 Raj Yuvraj Operator",
+    "phoneNumber": "+919800000007",
+    "email": "operator.g3@bookngo.local",
+    "role": "THEATRE_OPERATOR",
+    "passwordHash": "$2a$10$HdFQA2W3u.tqKpammo7iIu3mTBkSVS2zAwe9QnnBCtxVh3zQ9E3r.",
+    "accountStatus": "ACTIVE",
+    "theatreName": "G3 Raj Yuvraj",
+    "theatreId": "b1000000-0000-0000-0000-000000000007"
+  },
+  {
+    "userId": "e1000000-0000-0000-0000-000000000008",
+    "fullName": "Swarna Multiplex Operator",
+    "phoneNumber": "+919800000008",
+    "email": "operator.swarna@bookngo.local",
+    "role": "THEATRE_OPERATOR",
+    "passwordHash": "$2a$10$HdFQA2W3u.tqKpammo7iIu3mTBkSVS2zAwe9QnnBCtxVh3zQ9E3r.",
+    "accountStatus": "ACTIVE",
+    "theatreName": "Swarna Multiplex",
+    "theatreId": "b1000000-0000-0000-0000-000000000008"
+  },
+  {
+    "userId": "e1000000-0000-0000-0000-000000000009",
+    "fullName": "ABR Cinemas Operator",
+    "phoneNumber": "+919800000009",
+    "email": "operator.abr@bookngo.local",
+    "role": "THEATRE_OPERATOR",
+    "passwordHash": "$2a$10$HdFQA2W3u.tqKpammo7iIu3mTBkSVS2zAwe9QnnBCtxVh3zQ9E3r.",
+    "accountStatus": "ACTIVE",
+    "theatreName": "ABR Cinemas Neo Screen X",
+    "theatreId": "b1000000-0000-0000-0000-000000000009"
+  },
+  {
+    "userId": "e1000000-0000-0000-0000-000000000010",
+    "fullName": "Ram Cinemas Operator",
+    "phoneNumber": "+919800000010",
+    "email": "operator.ram@bookngo.local",
+    "role": "THEATRE_OPERATOR",
+    "passwordHash": "$2a$10$HdFQA2W3u.tqKpammo7iIu3mTBkSVS2zAwe9QnnBCtxVh3zQ9E3r.",
+    "accountStatus": "ACTIVE",
+    "theatreName": "Ram Cinemas, Gunadala",
+    "theatreId": "b1000000-0000-0000-0000-000000000010"
+  }
+]

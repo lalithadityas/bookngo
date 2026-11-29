@@ -51,6 +51,14 @@ public class ShowController {
         return ResponseEntity.ok(shows);
     }
 
+    @GetMapping("/screening-movies")
+    public ResponseEntity<List<UUID>> getScreeningMovieIds(
+            @RequestParam(required = false, defaultValue = "Vijayawada") String city,
+            @RequestParam(required = false, defaultValue = "true") boolean upcomingOnly) {
+        List<UUID> movieIds = showService.getScreeningMovieIds(city, upcomingOnly);
+        return ResponseEntity.ok(movieIds);
+    }
+
     @PostMapping
     @PreAuthorize("hasAnyRole('THEATRE_OPERATOR', 'ADMIN')")
     public ResponseEntity<ShowResponse> createShow(
