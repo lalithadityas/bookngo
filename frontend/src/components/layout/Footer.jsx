@@ -1,105 +1,91 @@
 import { Link } from 'react-router';
+import { Film, MapPin } from 'lucide-react';
 
-export function Footer() {
+const STOREFRONT_CITIES = [
+  'Vijayawada',
+  'Bengaluru',
+  'Hyderabad',
+  'Mumbai',
+  'Delhi',
+  'Chennai',
+];
+
+export function Footer({ selectedCity = 'Vijayawada', onCityChange }) {
   return (
-    <footer className="bg-slate-950 border-t border-slate-900 mt-auto pt-14 pb-8 text-xs text-slate-400">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 pb-12 border-b border-slate-900">
-          {/* Brand Info */}
-          <div className="lg:col-span-2 space-y-3">
-            <Link to="/" className="text-xl font-black tracking-tight text-white inline-flex items-center gap-1">
-              BookNGo<span className="text-red-500">.</span>
+    <footer className="mt-auto border-t border-white/[0.06] bg-[#050507] pt-12 text-[#A1A6B8] sm:pt-14">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 gap-10 border-b border-white/[0.06] pb-10 sm:grid-cols-2 lg:grid-cols-5 lg:gap-8">
+          <div className="space-y-4 sm:col-span-2">
+            <Link to="/" className="inline-flex items-center gap-2.5">
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-red-500/25 bg-red-600/15 text-[#E50914]">
+                <Film className="h-4 w-4" />
+              </span>
+              <span className="text-xl font-extrabold tracking-tight text-white">
+                BookNGo<span className="text-[#E50914]">.</span>
+              </span>
             </Link>
-            <p className="text-xs text-slate-400 max-w-sm leading-relaxed">
-              High-concurrency cinema ticket booking platform. Synchronized seat holds, transactional inventory allocation, and instant digital ticketing across Vijayawada.
+            <p className="max-w-sm text-xs leading-relaxed text-[#8E92A4]">
+              Your next great night at the movies starts here. Discover films, find a seat, and make it a night to remember.
             </p>
-            <div className="pt-2 flex items-center gap-2 text-[11px] text-emerald-400">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-              <span>API Gateway Connected (Port 8080)</span>
-            </div>
+            <p className="inline-flex items-center gap-2 text-[10px] font-medium uppercase tracking-[0.12em] text-[#64697D]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#E50914]" />
+              Made for the big screen
+            </p>
           </div>
 
-          {/* Navigation */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-200">
-              Navigation
-            </h4>
-            <ul className="space-y-2 text-xs">
-              <li>
-                <Link to="/" className="hover:text-red-400 transition-colors">
-                  Now Showing
-                </Link>
-              </li>
-              <li>
-                <Link to="/movies" className="hover:text-red-400 transition-colors">
-                  Movies Catalog
-                </Link>
-              </li>
-              <li>
-                <a href="#availability" className="hover:text-red-400 transition-colors">
-                  Vijayawada Theatres
-                </a>
-              </li>
+            <h2 className="text-[10px] font-semibold uppercase tracking-[0.16em] text-white">
+              Discover
+            </h2>
+            <ul className="space-y-2.5 text-xs">
+              <li><Link to="/" className="transition-colors hover:text-white cinema-transition">Home</Link></li>
+              <li><Link to="/movies" className="transition-colors hover:text-white cinema-transition">Movies</Link></li>
+              <li><Link to="/#availability" className="transition-colors hover:text-white cinema-transition">Theatres</Link></li>
             </ul>
           </div>
 
-          {/* Account */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-200">
-              Account
-            </h4>
-            <ul className="space-y-2 text-xs">
-              <li>
-                <Link to="/profile" className="hover:text-red-400 transition-colors">
-                  Customer Profile
-                </Link>
-              </li>
-              <li>
-                <Link to="/history" className="hover:text-red-400 transition-colors">
-                  My Bookings
-                </Link>
-              </li>
-              <li>
-                <Link to="/payments/history" className="hover:text-red-400 transition-colors">
-                  Payment History
-                </Link>
-              </li>
+            <h2 className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-white">
+              <MapPin className="h-3 w-3 text-red-400" />
+              Your city
+            </h2>
+            <ul className="grid grid-cols-2 gap-x-3 gap-y-2.5 text-xs">
+              {STOREFRONT_CITIES.map((city) => (
+                <li key={city}>
+                  <Link
+                    to="/"
+                    onClick={() => onCityChange?.(city)}
+                    aria-current={selectedCity === city ? 'page' : undefined}
+                    className={`transition-colors cinema-transition ${
+                      selectedCity === city ? 'text-red-400' : 'hover:text-white'
+                    }`}
+                  >
+                    {city}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 
-          {/* Platform & Support */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-200">
-              Platform &amp; Legal
-            </h4>
-            <ul className="space-y-2 text-xs">
-              <li>
-                <Link to="/tickets" className="hover:text-red-400 transition-colors">
-                  Digital Tickets
-                </Link>
-              </li>
-              <li>
-                <span className="text-slate-500">5-Min Seat Hold Guarantee</span>
-              </li>
-              <li>
-                <span className="text-slate-500">Zero Double Booking</span>
-              </li>
-              <li>
-                <span className="text-slate-500">Terms &amp; Privacy</span>
-              </li>
+            <h2 className="text-[10px] font-semibold uppercase tracking-[0.16em] text-white">
+              Your account
+            </h2>
+            <ul className="space-y-2.5 text-xs">
+              <li><Link to="/history" className="transition-colors hover:text-white cinema-transition">My Bookings</Link></li>
+              <li><Link to="/profile" className="transition-colors hover:text-white cinema-transition">Profile</Link></li>
+              <li><Link to="/payments/history" className="transition-colors hover:text-white cinema-transition">Payment History</Link></li>
+              <li><Link to="/tickets" className="transition-colors hover:text-white cinema-transition">Digital Tickets</Link></li>
             </ul>
           </div>
         </div>
 
-        {/* Bottom Bar */}
-        <div className="pt-6 flex flex-col sm:flex-row justify-between items-center text-[11px] text-slate-400 gap-3">
-          <p>© {new Date().getFullYear()} BookNGo India. High-Concurrency Cinema Booking System.</p>
-          <div className="flex items-center gap-4 text-slate-400">
-            <span>Privacy</span>
-            <span>•</span>
-            <span>Terms</span>
-            <span>•</span>
-            <span>Security</span>
+        <div className="flex flex-col gap-3 py-5 text-[10px] text-[#64697D] sm:flex-row sm:items-center sm:justify-between">
+          <p>© {new Date().getFullYear()} BookNGo India. Every seat has a story.</p>
+          <div className="flex items-center gap-3 font-metadata uppercase tracking-wider">
+            <span>Secure booking</span>
+            <span className="text-red-500/70">•</span>
+            <span>Built for cinema</span>
           </div>
         </div>
       </div>
