@@ -38,5 +38,13 @@ public class MovieCreateRequest {
 
     private String posterReference;
 
+    private Long tmdbId;
+
+    private String posterPath;
+
+    private String backdropPath;
+
     private Map<String, Object> metadata;
+
+    private List<String> cities;
 }

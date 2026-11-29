@@ -39,6 +39,17 @@ function formatDate(dateStr) {
   }
 }
 
+function formatMetadataValue(value) {
+  if (value == null) return '';
+  if (Array.isArray(value)) {
+    return value.map(formatMetadataValue).filter(Boolean).join(', ');
+  }
+  if (typeof value === 'object') {
+    return formatMetadataValue(value.name || value.title || value.value);
+  }
+  return String(value).trim();
+}
+
 export function MovieDetailPage() {
   const { movieId } = useParams();
   const { data: movie, isLoading, error, refetch } = useMovieDetail(movieId);
@@ -83,14 +94,79 @@ export function MovieDetailPage() {
     title,
     description,
     language,
-    genres = [],
     durationMinutes,
     releaseDate,
-    metadata = {},
   } = movie;
 
-  const cast = Array.isArray(metadata?.cast) ? metadata.cast : [];
-  const director = metadata?.director || null;
+  const metadata =
+    movie.metadata && typeof movie.metadata === 'object' && !Array.isArray(movie.metadata)
+      ? movie.metadata
+      : {};
+  const genreSource = movie.genres ?? metadata.genres;
+  const genres = Array.isArray(genreSource)
+    ? genreSource.map((genre) => (typeof genre === 'string' ? genre : genre?.name)).filter(Boolean)
+    : typeof genreSource === 'string'
+      ? genreSource.split(',').map((genre) => genre.trim()).filter(Boolean)
+      : [];
+  const castSource = [metadata.cast, metadata.credits?.cast, movie.cast].find(
+    (value) =>
+      (Array.isArray(value) && value.length > 0) ||
+      (typeof value === 'string' && value.trim())
+  );
+  const cast = (Array.isArray(castSource)
+    ? castSource
+    : typeof castSource === 'string'
+      ? castSource.split(',')
+      : []
+  )
+    .map((person) =>
+      typeof person === 'string'
+        ? person.trim()
+        : person?.name || person?.actor || person?.character
+    )
+    .filter(Boolean);
+  const crew = Array.isArray(metadata.crew)
+    ? metadata.crew
+    : Array.isArray(metadata.credits?.crew)
+      ? metadata.credits.crew
+      : [];
+  const directorValue =
+    metadata.director ||
+    movie.director ||
+    crew.find((person) => String(person?.job || '').toLowerCase() === 'director')?.name;
+  const director = typeof directorValue === 'string' ? directorValue : directorValue?.name;
+  const writers = [metadata.writer, metadata.writers, metadata.screenplay]
+    .flat()
+    .filter(Boolean)
+    .map((writer) => (typeof writer === 'string' ? writer : writer?.name))
+    .filter(Boolean);
+  const tagline = typeof metadata.tagline === 'string' ? metadata.tagline.trim() : '';
+  const certification = formatMetadataValue(
+    movie.certification || movie.censorRating || metadata.certification || metadata.certificationRating
+  );
+  const ratingValue = metadata.tmdbVoteAverage ?? metadata.voteAverage ?? metadata.rating;
+  const rating =
+    ratingValue != null && Number.isFinite(Number(ratingValue))
+      ? Number(ratingValue).toFixed(1)
+      : '';
+  const voteCount = metadata.tmdbVoteCount ?? metadata.voteCount;
+  const formattedVoteCount =
+    voteCount != null && Number.isFinite(Number(voteCount))
+      ? Number(voteCount).toLocaleString('en-IN')
+      : '';
+  const popularityValue = metadata.tmdbPopularity ?? metadata.popularity;
+  const popularity =
+    popularityValue != null && Number.isFinite(Number(popularityValue))
+    ? Number(metadata.tmdbPopularity ?? metadata.popularity).toFixed(1)
+    : '';
+  const metadataItems = [
+    { label: 'Original title', value: formatMetadataValue(metadata.originalTitle || movie.originalTitle) },
+    { label: 'Certification', value: certification },
+    { label: 'TMDB rating', value: rating ? `${rating} / 10` : '' },
+    { label: 'Rating votes', value: formattedVoteCount },
+    { label: 'Popularity', value: popularity },
+    { label: 'Original language', value: formatMetadataValue(metadata.originalLanguage) },
+  ].filter((item) => item.value);
 
   const resolvedPosterUrl = getMoviePosterUrl(movie);
   const resolvedCoverUrl = getMovieCoverUrl(movie);
@@ -170,6 +246,11 @@ export function MovieDetailPage() {
                     {language}
                   </Badge>
                 )}
+                {certification && (
+                  <Badge variant="outline" size="md">
+                    {certification}
+                  </Badge>
+                )}
                 <Badge variant="default" size="md">
                   2D
                 </Badge>
@@ -230,19 +311,45 @@ export function MovieDetailPage() {
                 <h2 className="text-xs font-bold uppercase tracking-wider text-slate-400">
                   Synopsis
                 </h2>
+                {tagline && (
+                  <p className="text-white font-semibold italic">{tagline}</p>
+                )}
                 <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-3xl">
                   {description ||
-                    'Experience this film in master-grade projection with real-time seat locking and instant gate pass admission.'}
+                    'No synopsis has been provided for this movie yet.'}
                 </p>
               </div>
 
+              {metadataItems.length > 0 && (
+                <section className="space-y-4 border-t border-slate-800/80 pt-6">
+                  <h2 className="text-xs font-bold uppercase tracking-wider text-slate-400">
+                    Movie Metadata
+                  </h2>
+                  <dl className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                    {metadataItems.map((item) => (
+                      <div
+                        key={item.label}
+                        className="min-w-0 rounded-xl bg-slate-900/60 border border-slate-800 p-3"
+                      >
+                        <dt className="text-[10px] font-semibold text-slate-500 uppercase tracking-wide">
+                          {item.label}
+                        </dt>
+                        <dd className="mt-1 truncate text-sm font-semibold text-white">
+                          {item.value}
+                        </dd>
+                      </div>
+                    ))}
+                  </dl>
+                </section>
+              )}
+
               {/* Cast & Crew Section */}
-              {(director || cast.length > 0) && (
-                <div className="space-y-4 border-t border-slate-800/80 pt-6">
+              <section className="space-y-4 border-t border-slate-800/80 pt-6">
                   <h2 className="text-xs font-bold uppercase tracking-wider text-slate-400">
                     Cast &amp; Crew
                   </h2>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  {(director || writers.length > 0) && (
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     {director && (
                       <div className="bg-slate-900/60 border border-slate-800 rounded-xl p-4">
                         <div className="text-[11px] font-semibold text-slate-500 uppercase tracking-wide">
@@ -253,19 +360,41 @@ export function MovieDetailPage() {
                         </div>
                       </div>
                     )}
-                    {cast.length > 0 && (
+                    {writers.length > 0 && (
                       <div className="bg-slate-900/60 border border-slate-800 rounded-xl p-4">
                         <div className="text-[11px] font-semibold text-slate-500 uppercase tracking-wide">
-                          Starring
+                          Written by
                         </div>
                         <div className="text-sm font-bold text-white mt-1">
-                          {cast.join(', ')}
+                          {writers.join(', ')}
                         </div>
                       </div>
                     )}
-                  </div>
-                </div>
-              )}
+                    </div>
+                  )}
+                    {cast.length > 0 && (
+                      <div className="space-y-2">
+                        <h3 className="text-[11px] font-semibold text-slate-500 uppercase tracking-wide">
+                          Starring
+                        </h3>
+                        <div className="flex flex-wrap gap-2">
+                          {cast.map((person, index) => (
+                            <span
+                              key={`${person}-${index}`}
+                              className="rounded-full bg-slate-900/60 border border-slate-800 px-3 py-1.5 text-xs font-medium text-slate-200"
+                            >
+                              {person}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+                  {cast.length === 0 && !director && writers.length === 0 && (
+                    <p className="text-sm text-slate-500">
+                      Cast and crew details are not available for this title yet.
+                    </p>
+                  )}
+              </section>
             </div>
           </div>
         </div>

@@ -83,9 +83,15 @@ export function MovieCard({ movie }) {
         {!showFallback && (
           <>
             <div className="absolute top-2.5 left-2.5 pointer-events-none flex items-center gap-1.5">
-              <span className="bg-black/60 backdrop-blur-md text-amber-400 text-[10px] font-bold px-2 py-0.5 rounded border border-white/10 flex items-center gap-1 shadow">
-                <span>★</span> 8.8/10
-              </span>
+              {movie?.metadata?.vote_average ? (
+                <span className="bg-black/60 backdrop-blur-md text-amber-400 text-[10px] font-bold px-2 py-0.5 rounded border border-white/10 flex items-center gap-1 shadow">
+                  <span>★</span> {Number(movie.metadata.vote_average).toFixed(1)}/10
+                </span>
+              ) : (
+                <span className="bg-black/60 backdrop-blur-md text-emerald-400 text-[10px] font-bold px-2 py-0.5 rounded border border-white/10 flex items-center gap-1 shadow">
+                  <span>●</span> Screening
+                </span>
+              )}
             </div>
             <div className="absolute top-2.5 right-2.5 pointer-events-none">
               <span className="bg-red-600/90 backdrop-blur-md text-white text-[10px] font-black uppercase px-1.5 py-0.5 rounded shadow">

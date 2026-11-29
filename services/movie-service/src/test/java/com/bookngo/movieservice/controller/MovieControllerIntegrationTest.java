@@ -389,4 +389,24 @@ class MovieControllerIntegrationTest {
         Movie updated = movieRepository.findById(activeMovie1.getMovieId()).orElseThrow();
         org.junit.jupiter.api.Assertions.assertEquals("1.43:1 IMAX", updated.getMetadata().get("aspectRatio"));
     }
+
+    @Test
+    void testSyncMovies_Unauthenticated_ReturnsUnauthorized() throws Exception {
+        mockMvc.perform(post("/api/v1/movies/sync"))
+                .andExpect(status().isUnauthorized());
+    }
+
+    @Test
+    void testSyncMovies_CustomerRole_ReturnsForbidden() throws Exception {
+        mockMvc.perform(post("/api/v1/movies/sync")
+                .header("Authorization", "Bearer " + customerToken))
+                .andExpect(status().isForbidden());
+    }
+
+    @Test
+    void testImportMovie_OperatorRole_ReturnsForbidden() throws Exception {
+        mockMvc.perform(post("/api/v1/movies/tmdb/import/12345")
+                .header("Authorization", "Bearer " + operatorToken))
+                .andExpect(status().isForbidden());
+    }
 }

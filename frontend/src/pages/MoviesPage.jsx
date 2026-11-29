@@ -1,13 +1,14 @@
 import { useState, useMemo } from 'react';
-import { useSearchParams } from 'react-router';
+import { useSearchParams, useOutletContext } from 'react-router';
 import { useMovies } from '../features/movies/hooks/useMovies';
 import { MovieGrid } from '../features/movies/components/MovieGrid';
 import { Button } from '../components/ui/Button';
 
 const COMMON_GENRES = ['Action', 'Drama', 'Thriller', 'Sci-Fi', 'Comedy', 'Romance', 'Animation', 'Crime', 'Family', 'Horror'];
-const COMMON_LANGUAGES = ['Telugu', 'Hindi', 'English', 'Tamil', 'Kannada', 'Malayalam'];
+const COMMON_LANGUAGES = ['Telugu', 'Hindi', 'Kannada', 'Malayalam', 'Tamil', 'English'];
 
 export function MoviesPage() {
+  const { selectedCity = 'Vijayawada' } = useOutletContext() || {};
   const [searchParams, setSearchParams] = useSearchParams();
 
   const titleQuery = searchParams.get('title') || '';
@@ -15,13 +16,14 @@ export function MoviesPage() {
   const [selectedLanguage, setSelectedLanguage] = useState('');
   const [selectedGenre, setSelectedGenre] = useState('');
 
-  // Active query parameters passed to Movie Service
+  // Active query parameters passed to Movie Service & Show Service
   const filters = useMemo(() => ({
     status: 'ACTIVE',
+    city: selectedCity,
     title: titleQuery || undefined,
     language: selectedLanguage || undefined,
     genre: selectedGenre || undefined,
-  }), [titleQuery, selectedLanguage, selectedGenre]);
+  }), [selectedCity, titleQuery, selectedLanguage, selectedGenre]);
 
   const { data: movies, isLoading, error, refetch } = useMovies(filters);
 
@@ -54,7 +56,7 @@ export function MoviesPage() {
             Explore Movies
           </h1>
           <p className="text-xs sm:text-sm text-slate-400">
-            Browse currently active verified films playing in theatres
+            Browse verified films currently screening or scheduled in {selectedCity}
           </p>
         </div>
 
@@ -127,11 +129,11 @@ export function MoviesPage() {
         isLoading={isLoading}
         error={error}
         onRetry={refetch}
-        emptyTitle={hasActiveFilters ? 'No Matching Movies Found' : 'No Active Movies Available'}
+        emptyTitle={hasActiveFilters ? 'No Matching Movies Found' : `No Active Movies in ${selectedCity}`}
         emptyDescription={
           hasActiveFilters
-            ? 'We could not find any active films matching your filter criteria. Try clearing search filters.'
-            : 'There are currently no active movies scheduled in the BookNGo catalog.'
+            ? `We could not find any active films screening in ${selectedCity} matching your filter criteria. Try clearing search filters.`
+            : `There are currently no verified shows scheduled across theatres in ${selectedCity}.`
         }
       />
     </div>
