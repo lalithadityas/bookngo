@@ -27,6 +27,13 @@ public class MovieDto {
     private Integer durationMinutes;
     private LocalDate releaseDate;
     private String posterReference;
+    private Long tmdbId;
+    private String posterPath;
+    private String backdropPath;
+    private String posterUrl;
+    private String backdropUrl;
+    private java.time.OffsetDateTime lastSyncedAt;
     private String status;
     private Map<String, Object> metadata;
+    private List<String> cities;
 }

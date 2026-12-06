@@ -5,44 +5,40 @@ export function SeatLegend({
 }) {
   return (
     <div
-      className={`flex flex-wrap items-center justify-center gap-4 sm:gap-8 py-3 px-4 bg-slate-950/60 border border-slate-800/80 rounded-2xl text-xs ${className}`}
+      className={`flex flex-wrap items-center justify-center gap-4 sm:gap-6 py-3 px-4 bg-[#111218]/90 backdrop-blur-xl border border-white/[0.07] rounded-2xl text-xs shadow-[0_12px_30px_rgba(0,0,0,0.35)] ${className}`}
+      aria-label="Seat availability legend"
     >
-      {/* Available */}
       <div className="flex items-center gap-2">
-        <div className="w-5 h-5 rounded-lg border-2 border-slate-600 bg-slate-900/60" />
-        <span className="text-slate-300 font-medium">Available</span>
+        <span className="w-5 h-5 rounded-t-lg rounded-b-sm border border-white/15 bg-[#161822]" aria-hidden="true" />
+        <span className="text-[#A1A6B8] font-medium">Available</span>
       </div>
 
-      {/* Selected */}
       <div className="flex items-center gap-2">
-        <div className="w-5 h-5 rounded-lg bg-red-600 border-2 border-red-500 shadow-md shadow-red-600/30" />
-        <span className="text-white font-bold">Selected</span>
+        <span className="w-5 h-5 rounded-t-lg rounded-b-sm bg-[#E50914] border border-red-400 shadow-[0_0_12px_rgba(229,9,20,0.4)]" aria-hidden="true" />
+        <span className="text-white font-semibold">Selected</span>
       </div>
 
-      {/* Held by Others */}
       <div className="flex items-center gap-2">
-        <div className="w-5 h-5 rounded-lg border-2 border-amber-500/60 bg-amber-950/30 relative overflow-hidden">
-          <div className="absolute inset-0 bg-[linear-gradient(45deg,transparent_25%,rgba(245,158,11,0.3)_50%,transparent_75%)] bg-[length:6px_6px]" />
-        </div>
-        <span className="text-amber-400 font-medium">Held</span>
+        <span className="w-5 h-5 rounded-t-lg rounded-b-sm border border-amber-500/40 bg-amber-500/[0.06] opacity-60" aria-hidden="true" />
+        <span className="text-[#8E92A4] font-medium">Held</span>
       </div>
 
-      {/* Booked / Sold */}
       <div className="flex items-center gap-2">
-        <div className="w-5 h-5 rounded-lg bg-slate-800/60 border border-slate-700/40 opacity-60" />
-        <span className="text-slate-500 font-medium">Booked</span>
+        <span className="relative w-5 h-5 rounded-t-lg rounded-b-sm bg-white/[0.03] border border-white/[0.05] opacity-50 overflow-hidden" aria-hidden="true">
+          <span className="absolute left-0 top-1/2 w-full border-t border-white/20 -rotate-45" />
+        </span>
+        <span className="text-[#64697D] font-medium">Sold</span>
       </div>
 
-      {/* Category tiers if provided */}
       {categories.length > 0 && (
-        <div className="hidden md:flex items-center gap-3 pl-4 border-l border-slate-800">
+        <div className="hidden md:flex items-center gap-3 pl-4 border-l border-white/[0.08]">
           {categories.map((cat) => (
             <span
               key={cat.tier || cat.name}
-              className="text-[11px] font-semibold text-slate-400"
+              className="text-[11px] font-semibold text-[#8E92A4]"
             >
-              <span className="text-slate-200">{cat.tier || cat.name}:</span>{' '}
-              <span className="text-red-400">
+              <span className="text-[#A1A6B8]">{cat.tier || cat.name}:</span>{' '}
+              <span className="text-red-400 font-metadata">
                 {currencySymbol}{cat.price}
               </span>
             </span>

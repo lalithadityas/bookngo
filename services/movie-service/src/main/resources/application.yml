@@ -4,9 +4,10 @@ server:
 spring:
   application:
     name: movie-service
-
   config:
     import: optional:file:.env[.properties]
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:local}
 
   datasource:
     url: jdbc:postgresql://${DB_HOST}:${DB_PORT}/${DB_NAME}
@@ -33,3 +34,14 @@ app:
   jwt:
     secret: ${JWT_SECRET}
     expiration-ms: ${JWT_EXPIRATION_MS}
+
+tmdb:
+  api:
+    base-url: https://api.themoviedb.org/3
+    image-base-url: https://image.tmdb.org/t/p
+    read-access-token: ${TMDB_API_READ_ACCESS_TOKEN:}
+  sync:
+    enabled: ${TMDB_SYNC_ENABLED:true}
+    cron: ${TMDB_SYNC_CRON:0 0 3 * * *}
+    region: ${TMDB_SYNC_REGION:IN}
+    default-pages: ${TMDB_SYNC_PAGES:2}

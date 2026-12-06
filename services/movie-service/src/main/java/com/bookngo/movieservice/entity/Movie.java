@@ -58,6 +58,11 @@ public class Movie {
     @Builder.Default
     private List<String> genres = new ArrayList<>();
 
+    @JdbcTypeCode(SqlTypes.JSON)
+    @Column(name = "cities")
+    @Builder.Default
+    private List<String> cities = new ArrayList<>();
+
     @Column(name = "duration_minutes", nullable = false)
     private Integer durationMinutes;
 
@@ -66,6 +71,18 @@ public class Movie {
 
     @Column(name = "poster_reference", columnDefinition = "TEXT")
     private String posterReference;
+
+    @Column(name = "tmdb_id", unique = true)
+    private Long tmdbId;
+
+    @Column(name = "poster_path", length = 255)
+    private String posterPath;
+
+    @Column(name = "backdrop_path", length = 255)
+    private String backdropPath;
+
+    @Column(name = "last_synced_at")
+    private OffsetDateTime lastSyncedAt;
 
     @JdbcTypeCode(SqlTypes.JSON)
     @Column(name = "metadata", nullable = false)

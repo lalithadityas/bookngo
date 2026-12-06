@@ -1,10 +1,10 @@
 import { Check } from 'lucide-react';
 
 const DEFAULT_STEPS = [
-  { step: 1, label: 'CHOOSE A MOVIE', shortLabel: 'Movie' },
-  { step: 2, label: 'CHOOSE SEATS', shortLabel: 'Seats' },
-  { step: 3, label: 'PURCHASE', shortLabel: 'Purchase' },
-  { step: 4, label: 'COMPLETE', shortLabel: 'Ticket' },
+  { step: 1, label: 'Choose a Movie', shortLabel: 'Movie' },
+  { step: 2, label: 'Choose Seats', shortLabel: 'Seats' },
+  { step: 3, label: 'Purchase', shortLabel: 'Purchase' },
+  { step: 4, label: 'Complete', shortLabel: 'Ticket' },
 ];
 
 export function ProgressIndicator({
@@ -15,12 +15,12 @@ export function ProgressIndicator({
   return (
     <nav
       aria-label="Booking Progress"
-      className={`w-full py-4 border-b border-slate-800/80 bg-slate-950/60 backdrop-blur-md ${className}`}
+      className={`w-full py-3 border-b border-white/[0.06] bg-[#060608]/70 backdrop-blur-xl ${className}`}
     >
       <div className="max-w-4xl mx-auto px-4 sm:px-6">
         <ol className="flex items-center justify-between relative">
           {/* Background connecting line */}
-          <div className="absolute left-6 right-6 top-1/2 -translate-y-1/2 h-0.5 bg-slate-800 -z-0" />
+          <div className="absolute left-6 right-6 top-1/2 -translate-y-1/2 h-px bg-white/[0.08] -z-0" />
 
           {steps.map((item) => {
             const isCompleted = item.step < currentStep;
@@ -32,12 +32,12 @@ export function ProgressIndicator({
                 className="relative z-10 flex flex-col items-center group"
               >
                 <div
-                  className={`w-8 h-8 sm:w-9 sm:h-9 rounded-full flex items-center justify-center font-bold text-xs transition-all duration-200 ${
+                  className={`w-7 h-7 rounded-full flex items-center justify-center font-semibold text-[10px] transition-all duration-200 ${
                     isCompleted
-                      ? 'bg-red-600 text-white shadow-md shadow-red-600/30'
+                      ? 'bg-[#E50914] text-white shadow-[0_0_16px_rgba(229,9,20,0.28)]'
                       : isCurrent
-                        ? 'bg-slate-900 border-2 border-red-500 text-red-500 shadow-lg shadow-red-600/20 scale-110'
-                        : 'bg-slate-900 border border-slate-800 text-slate-500'
+                        ? 'bg-[#111218] border-2 border-red-500 text-red-400 shadow-[0_0_16px_rgba(229,9,20,0.18)] scale-110'
+                        : 'bg-[#111218] border border-white/[0.08] text-[#64697D]'
                   }`}
                 >
                   {isCompleted ? (
@@ -48,12 +48,12 @@ export function ProgressIndicator({
                 </div>
 
                 <span
-                  className={`text-[10px] sm:text-xs font-bold tracking-wider uppercase mt-2 text-center transition-colors ${
+                  className={`text-[10px] sm:text-xs font-medium tracking-wide mt-1.5 text-center transition-colors ${
                     isCurrent
                       ? 'text-white'
                       : isCompleted
-                        ? 'text-slate-300'
-                        : 'text-slate-500'
+                        ? 'text-[#A1A6B8]'
+                        : 'text-[#64697D]'
                   }`}
                 >
                   <span className="hidden sm:inline">{item.label}</span>

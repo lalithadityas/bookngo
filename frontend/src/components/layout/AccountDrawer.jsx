@@ -11,12 +11,14 @@ import {
   LogOut,
   X,
   ChevronRight,
+  ShieldAlert,
+  Building2,
 } from 'lucide-react';
 import { useAuth } from '../../context/useAuth';
 import { IconButton } from '../ui/IconButton';
 
 export function AccountDrawer({ isOpen, onClose }) {
-  const { user, logout } = useAuth();
+  const { user, logout, isAdmin, isOperator } = useAuth();
   const navigate = useNavigate();
 
   // Handle escape key to close
@@ -110,6 +112,41 @@ export function AccountDrawer({ isOpen, onClose }) {
 
         {/* Drawer Body Navigation */}
         <div className="p-6 space-y-6 flex-1">
+          {/* Section: Staff Portals (If Admin or Operator) */}
+          {(isAdmin || isOperator) && (
+            <div className="space-y-1.5 p-3 rounded-2xl bg-white/[0.03] border border-white/10">
+              <div className="text-[10px] font-black uppercase tracking-wider text-amber-400 px-1 pb-1">
+                Management Portals
+              </div>
+              {isAdmin && (
+                <Link
+                  to="/admin/dashboard"
+                  onClick={onClose}
+                  className="flex items-center justify-between px-3 py-2 rounded-xl text-xs font-bold text-red-400 hover:text-white hover:bg-red-600/20 transition-colors group"
+                >
+                  <div className="flex items-center gap-2.5">
+                    <ShieldAlert className="w-4 h-4 text-red-500" />
+                    <span>Admin Dashboard</span>
+                  </div>
+                  <ChevronRight className="w-3.5 h-3.5 text-zinc-500 group-hover:text-white" />
+                </Link>
+              )}
+              {isOperator && (
+                <Link
+                  to="/operator/dashboard"
+                  onClick={onClose}
+                  className="flex items-center justify-between px-3 py-2 rounded-xl text-xs font-bold text-amber-400 hover:text-white hover:bg-amber-600/20 transition-colors group"
+                >
+                  <div className="flex items-center gap-2.5">
+                    <Building2 className="w-4 h-4 text-amber-500" />
+                    <span>Operator Portal</span>
+                  </div>
+                  <ChevronRight className="w-3.5 h-3.5 text-zinc-500 group-hover:text-white" />
+                </Link>
+              )}
+            </div>
+          )}
+
           {/* Section: Account */}
           <div className="space-y-1.5">
             <div className="text-[10px] font-black uppercase tracking-wider text-slate-500 px-3">

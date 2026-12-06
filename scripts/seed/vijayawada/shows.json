@@ -1,0 +1,4526 @@
+[
+  {
+    "showId": "d1000000-0000-0000-0000-000000000001",
+    "movieId": "a1000000-0000-0000-0000-000000000006",
+    "theatreId": "b1000000-0000-0000-0000-000000000001",
+    "screenId": "c1000000-0000-0000-0000-000000000001",
+    "startsAt": "2026-09-27T10:00:00+05:30",
+    "endsAt": "2026-09-27T11:45:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T08:00:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Resident Evil",
+      "theatreName": "INOX: Laila Mall",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000002",
+    "movieId": "a1000000-0000-0000-0000-000000000013",
+    "theatreId": "b1000000-0000-0000-0000-000000000001",
+    "screenId": "c1000000-0000-0000-0000-000000000002",
+    "startsAt": "2026-09-27T10:05:00+05:30",
+    "endsAt": "2026-09-27T12:20:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T08:05:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Hanuman Ansh",
+      "theatreName": "INOX: Laila Mall",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000003",
+    "movieId": "a1000000-0000-0000-0000-000000000012",
+    "theatreId": "b1000000-0000-0000-0000-000000000001",
+    "screenId": "c1000000-0000-0000-0000-000000000003",
+    "startsAt": "2026-09-27T10:25:00+05:30",
+    "endsAt": "2026-09-27T12:45:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T08:25:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mirzapur: The Movie",
+      "theatreName": "INOX: Laila Mall",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000004",
+    "movieId": "a1000000-0000-0000-0000-000000000009",
+    "theatreId": "b1000000-0000-0000-0000-000000000001",
+    "screenId": "c1000000-0000-0000-0000-000000000001",
+    "startsAt": "2026-09-27T12:05:00+05:30",
+    "endsAt": "2026-09-27T14:24:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T10:05:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Kaagitham Padavalu",
+      "theatreName": "INOX: Laila Mall",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000005",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000001",
+    "screenId": "c1000000-0000-0000-0000-000000000002",
+    "startsAt": "2026-09-27T13:10:00+05:30",
+    "endsAt": "2026-09-27T15:44:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T11:10:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "INOX: Laila Mall",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000006",
+    "movieId": "a1000000-0000-0000-0000-000000000008",
+    "theatreId": "b1000000-0000-0000-0000-000000000001",
+    "screenId": "c1000000-0000-0000-0000-000000000003",
+    "startsAt": "2026-09-27T14:20:00+05:30",
+    "endsAt": "2026-09-27T16:18:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T12:20:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Secret Soldier",
+      "theatreName": "INOX: Laila Mall",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000007",
+    "movieId": "a1000000-0000-0000-0000-000000000005",
+    "theatreId": "b1000000-0000-0000-0000-000000000001",
+    "screenId": "c1000000-0000-0000-0000-000000000001",
+    "startsAt": "2026-09-27T15:00:00+05:30",
+    "endsAt": "2026-09-27T17:01:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T13:00:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Happy Journey",
+      "theatreName": "INOX: Laila Mall",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000008",
+    "movieId": "a1000000-0000-0000-0000-000000000003",
+    "theatreId": "b1000000-0000-0000-0000-000000000001",
+    "screenId": "c1000000-0000-0000-0000-000000000002",
+    "startsAt": "2026-09-27T16:20:00+05:30",
+    "endsAt": "2026-09-27T18:54:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T14:20:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mahendragiri Varahi",
+      "theatreName": "INOX: Laila Mall",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000009",
+    "movieId": "a1000000-0000-0000-0000-000000000004",
+    "theatreId": "b1000000-0000-0000-0000-000000000001",
+    "screenId": "c1000000-0000-0000-0000-000000000001",
+    "startsAt": "2026-09-27T19:05:00+05:30",
+    "endsAt": "2026-09-27T21:40:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T17:05:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Bethlehem Kudumba Unit",
+      "theatreName": "INOX: Laila Mall",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000010",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000001",
+    "screenId": "c1000000-0000-0000-0000-000000000002",
+    "startsAt": "2026-09-27T19:30:00+05:30",
+    "endsAt": "2026-09-27T22:04:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T17:30:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "INOX: Laila Mall",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000011",
+    "movieId": "a1000000-0000-0000-0000-000000000002",
+    "theatreId": "b1000000-0000-0000-0000-000000000001",
+    "screenId": "c1000000-0000-0000-0000-000000000001",
+    "startsAt": "2026-09-27T22:20:00+05:30",
+    "endsAt": "2026-09-28T00:45:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T20:20:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Irumudi",
+      "theatreName": "INOX: Laila Mall",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000012",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000001",
+    "screenId": "c1000000-0000-0000-0000-000000000002",
+    "startsAt": "2026-09-27T22:40:00+05:30",
+    "endsAt": "2026-09-28T01:14:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T20:40:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "INOX: Laila Mall",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000013",
+    "movieId": "a1000000-0000-0000-0000-000000000005",
+    "theatreId": "b1000000-0000-0000-0000-000000000001",
+    "screenId": "c1000000-0000-0000-0000-000000000003",
+    "startsAt": "2026-09-27T22:50:00+05:30",
+    "endsAt": "2026-09-28T00:51:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T20:50:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Happy Journey",
+      "theatreName": "INOX: Laila Mall",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000014",
+    "movieId": "a1000000-0000-0000-0000-000000000007",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000004",
+    "startsAt": "2026-09-27T10:25:00+05:30",
+    "endsAt": "2026-09-27T12:40:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T08:25:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Epic - First Semester",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000015",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000005",
+    "startsAt": "2026-09-27T10:45:00+05:30",
+    "endsAt": "2026-09-27T13:19:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T08:45:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000016",
+    "movieId": "a1000000-0000-0000-0000-000000000003",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000006",
+    "startsAt": "2026-09-27T10:55:00+05:30",
+    "endsAt": "2026-09-27T13:29:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T08:55:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mahendragiri Varahi",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000017",
+    "movieId": "a1000000-0000-0000-0000-000000000006",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000007",
+    "startsAt": "2026-09-27T11:00:00+05:30",
+    "endsAt": "2026-09-27T12:45:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T09:00:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Resident Evil",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 4",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000018",
+    "movieId": "a1000000-0000-0000-0000-000000000006",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000004",
+    "startsAt": "2026-09-27T12:55:00+05:30",
+    "endsAt": "2026-09-27T14:40:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T10:55:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Resident Evil",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000019",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000007",
+    "startsAt": "2026-09-27T13:20:00+05:30",
+    "endsAt": "2026-09-27T15:54:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T11:20:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 4",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000020",
+    "movieId": "a1000000-0000-0000-0000-000000000007",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000005",
+    "startsAt": "2026-09-27T13:30:00+05:30",
+    "endsAt": "2026-09-27T15:45:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T11:30:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Epic - First Semester",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000021",
+    "movieId": "a1000000-0000-0000-0000-000000000004",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000006",
+    "startsAt": "2026-09-27T13:45:00+05:30",
+    "endsAt": "2026-09-27T16:20:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T11:45:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Bethlehem Kudumba Unit",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000022",
+    "movieId": "a1000000-0000-0000-0000-000000000005",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000008",
+    "startsAt": "2026-09-27T14:05:00+05:30",
+    "endsAt": "2026-09-27T16:06:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T12:05:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Happy Journey",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 5",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000023",
+    "movieId": "a1000000-0000-0000-0000-000000000002",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000004",
+    "startsAt": "2026-09-27T15:05:00+05:30",
+    "endsAt": "2026-09-27T17:30:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T13:05:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Irumudi",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000024",
+    "movieId": "a1000000-0000-0000-0000-000000000004",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000005",
+    "startsAt": "2026-09-27T16:30:00+05:30",
+    "endsAt": "2026-09-27T19:05:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T14:30:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Bethlehem Kudumba Unit",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000025",
+    "movieId": "a1000000-0000-0000-0000-000000000003",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000006",
+    "startsAt": "2026-09-27T16:40:00+05:30",
+    "endsAt": "2026-09-27T19:14:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T14:40:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mahendragiri Varahi",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000026",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000007",
+    "startsAt": "2026-09-27T16:55:00+05:30",
+    "endsAt": "2026-09-27T19:29:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T14:55:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 4",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000027",
+    "movieId": "a1000000-0000-0000-0000-000000000006",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000004",
+    "startsAt": "2026-09-27T18:05:00+05:30",
+    "endsAt": "2026-09-27T19:50:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T16:05:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Resident Evil",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000028",
+    "movieId": "a1000000-0000-0000-0000-000000000004",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000005",
+    "startsAt": "2026-09-27T19:35:00+05:30",
+    "endsAt": "2026-09-27T22:10:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T17:35:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Bethlehem Kudumba Unit",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000029",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000006",
+    "startsAt": "2026-09-27T19:40:00+05:30",
+    "endsAt": "2026-09-27T22:14:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T17:40:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000030",
+    "movieId": "a1000000-0000-0000-0000-000000000007",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000007",
+    "startsAt": "2026-09-27T19:50:00+05:30",
+    "endsAt": "2026-09-27T22:05:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T17:50:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Epic - First Semester",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 4",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000031",
+    "movieId": "a1000000-0000-0000-0000-000000000003",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000004",
+    "startsAt": "2026-09-27T20:05:00+05:30",
+    "endsAt": "2026-09-27T22:39:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T18:05:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mahendragiri Varahi",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000032",
+    "movieId": "a1000000-0000-0000-0000-000000000002",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000008",
+    "startsAt": "2026-09-27T20:15:00+05:30",
+    "endsAt": "2026-09-27T22:40:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T18:15:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Irumudi",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 5",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000033",
+    "movieId": "a1000000-0000-0000-0000-000000000003",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000005",
+    "startsAt": "2026-09-27T22:45:00+05:30",
+    "endsAt": "2026-09-28T01:19:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T20:45:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mahendragiri Varahi",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000034",
+    "movieId": "a1000000-0000-0000-0000-000000000004",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000004",
+    "startsAt": "2026-09-27T22:50:00+05:30",
+    "endsAt": "2026-09-28T01:25:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T20:50:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Bethlehem Kudumba Unit",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000035",
+    "movieId": "a1000000-0000-0000-0000-000000000007",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000006",
+    "startsAt": "2026-09-27T22:55:00+05:30",
+    "endsAt": "2026-09-28T01:10:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T20:55:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Epic - First Semester",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000036",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000002",
+    "screenId": "c1000000-0000-0000-0000-000000000007",
+    "startsAt": "2026-09-27T23:15:00+05:30",
+    "endsAt": "2026-09-28T01:49:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T21:15:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "Cinepolis: PVP Square Mall",
+      "screenName": "Screen 4",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000037",
+    "movieId": "a1000000-0000-0000-0000-000000000004",
+    "theatreId": "b1000000-0000-0000-0000-000000000003",
+    "screenId": "c1000000-0000-0000-0000-000000000010",
+    "startsAt": "2026-09-27T10:30:00+05:30",
+    "endsAt": "2026-09-27T13:05:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T08:30:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Bethlehem Kudumba Unit",
+      "theatreName": "Cinepolis: Power One Mall",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000038",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000003",
+    "screenId": "c1000000-0000-0000-0000-000000000011",
+    "startsAt": "2026-09-27T10:30:00+05:30",
+    "endsAt": "2026-09-27T13:04:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T08:30:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "Cinepolis: Power One Mall",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000039",
+    "movieId": "a1000000-0000-0000-0000-000000000006",
+    "theatreId": "b1000000-0000-0000-0000-000000000003",
+    "screenId": "c1000000-0000-0000-0000-000000000012",
+    "startsAt": "2026-09-27T11:00:00+05:30",
+    "endsAt": "2026-09-27T12:45:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T09:00:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Resident Evil",
+      "theatreName": "Cinepolis: Power One Mall",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000040",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000003",
+    "screenId": "c1000000-0000-0000-0000-000000000012",
+    "startsAt": "2026-09-27T13:00:00+05:30",
+    "endsAt": "2026-09-27T15:34:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T11:00:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "Cinepolis: Power One Mall",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000041",
+    "movieId": "a1000000-0000-0000-0000-000000000006",
+    "theatreId": "b1000000-0000-0000-0000-000000000003",
+    "screenId": "c1000000-0000-0000-0000-000000000013",
+    "startsAt": "2026-09-27T13:10:00+05:30",
+    "endsAt": "2026-09-27T14:55:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T11:10:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Resident Evil",
+      "theatreName": "Cinepolis: Power One Mall",
+      "screenName": "Screen 4",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000042",
+    "movieId": "a1000000-0000-0000-0000-000000000004",
+    "theatreId": "b1000000-0000-0000-0000-000000000003",
+    "screenId": "c1000000-0000-0000-0000-000000000010",
+    "startsAt": "2026-09-27T13:40:00+05:30",
+    "endsAt": "2026-09-27T16:15:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T11:40:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Bethlehem Kudumba Unit",
+      "theatreName": "Cinepolis: Power One Mall",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000043",
+    "movieId": "a1000000-0000-0000-0000-000000000005",
+    "theatreId": "b1000000-0000-0000-0000-000000000003",
+    "screenId": "c1000000-0000-0000-0000-000000000011",
+    "startsAt": "2026-09-27T13:40:00+05:30",
+    "endsAt": "2026-09-27T15:41:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T11:40:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Happy Journey",
+      "theatreName": "Cinepolis: Power One Mall",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000044",
+    "movieId": "a1000000-0000-0000-0000-000000000002",
+    "theatreId": "b1000000-0000-0000-0000-000000000003",
+    "screenId": "c1000000-0000-0000-0000-000000000013",
+    "startsAt": "2026-09-27T15:20:00+05:30",
+    "endsAt": "2026-09-27T17:45:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T13:20:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Irumudi",
+      "theatreName": "Cinepolis: Power One Mall",
+      "screenName": "Screen 4",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000045",
+    "movieId": "a1000000-0000-0000-0000-000000000007",
+    "theatreId": "b1000000-0000-0000-0000-000000000003",
+    "screenId": "c1000000-0000-0000-0000-000000000011",
+    "startsAt": "2026-09-27T16:15:00+05:30",
+    "endsAt": "2026-09-27T18:30:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T14:15:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Epic - First Semester",
+      "theatreName": "Cinepolis: Power One Mall",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000046",
+    "movieId": "a1000000-0000-0000-0000-000000000003",
+    "theatreId": "b1000000-0000-0000-0000-000000000003",
+    "screenId": "c1000000-0000-0000-0000-000000000012",
+    "startsAt": "2026-09-27T16:15:00+05:30",
+    "endsAt": "2026-09-27T18:49:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T14:15:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mahendragiri Varahi",
+      "theatreName": "Cinepolis: Power One Mall",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000047",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000003",
+    "screenId": "c1000000-0000-0000-0000-000000000010",
+    "startsAt": "2026-09-27T16:55:00+05:30",
+    "endsAt": "2026-09-27T19:29:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T14:55:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "Cinepolis: Power One Mall",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000048",
+    "movieId": "a1000000-0000-0000-0000-000000000006",
+    "theatreId": "b1000000-0000-0000-0000-000000000003",
+    "screenId": "c1000000-0000-0000-0000-000000000013",
+    "startsAt": "2026-09-27T18:20:00+05:30",
+    "endsAt": "2026-09-27T20:05:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T16:20:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Resident Evil",
+      "theatreName": "Cinepolis: Power One Mall",
+      "screenName": "Screen 4",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000049",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000003",
+    "screenId": "c1000000-0000-0000-0000-000000000011",
+    "startsAt": "2026-09-27T19:20:00+05:30",
+    "endsAt": "2026-09-27T21:54:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T17:20:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "Cinepolis: Power One Mall",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000050",
+    "movieId": "a1000000-0000-0000-0000-000000000005",
+    "theatreId": "b1000000-0000-0000-0000-000000000003",
+    "screenId": "c1000000-0000-0000-0000-000000000012",
+    "startsAt": "2026-09-27T19:25:00+05:30",
+    "endsAt": "2026-09-27T21:26:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T17:25:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Happy Journey",
+      "theatreName": "Cinepolis: Power One Mall",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000051",
+    "movieId": "a1000000-0000-0000-0000-000000000004",
+    "theatreId": "b1000000-0000-0000-0000-000000000003",
+    "screenId": "c1000000-0000-0000-0000-000000000010",
+    "startsAt": "2026-09-27T20:10:00+05:30",
+    "endsAt": "2026-09-27T22:45:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T18:10:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Bethlehem Kudumba Unit",
+      "theatreName": "Cinepolis: Power One Mall",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000052",
+    "movieId": "a1000000-0000-0000-0000-000000000002",
+    "theatreId": "b1000000-0000-0000-0000-000000000003",
+    "screenId": "c1000000-0000-0000-0000-000000000013",
+    "startsAt": "2026-09-27T20:30:00+05:30",
+    "endsAt": "2026-09-27T22:55:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T18:30:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Irumudi",
+      "theatreName": "Cinepolis: Power One Mall",
+      "screenName": "Screen 4",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000053",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000003",
+    "screenId": "c1000000-0000-0000-0000-000000000011",
+    "startsAt": "2026-09-27T22:30:00+05:30",
+    "endsAt": "2026-09-28T01:04:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T20:30:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "Cinepolis: Power One Mall",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000054",
+    "movieId": "a1000000-0000-0000-0000-000000000006",
+    "theatreId": "b1000000-0000-0000-0000-000000000003",
+    "screenId": "c1000000-0000-0000-0000-000000000010",
+    "startsAt": "2026-09-27T23:30:00+05:30",
+    "endsAt": "2026-09-28T01:15:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T21:30:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Resident Evil",
+      "theatreName": "Cinepolis: Power One Mall",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000055",
+    "movieId": "a1000000-0000-0000-0000-000000000005",
+    "theatreId": "b1000000-0000-0000-0000-000000000006",
+    "screenId": "c1000000-0000-0000-0000-000000000022",
+    "startsAt": "2026-09-27T11:55:00+05:30",
+    "endsAt": "2026-09-27T13:56:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T09:55:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Happy Journey",
+      "theatreName": "INOX: Urvasi Complex",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000056",
+    "movieId": "a1000000-0000-0000-0000-000000000006",
+    "theatreId": "b1000000-0000-0000-0000-000000000006",
+    "screenId": "c1000000-0000-0000-0000-000000000023",
+    "startsAt": "2026-09-27T12:35:00+05:30",
+    "endsAt": "2026-09-27T14:20:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T10:35:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Resident Evil",
+      "theatreName": "INOX: Urvasi Complex",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000057",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000006",
+    "screenId": "c1000000-0000-0000-0000-000000000024",
+    "startsAt": "2026-09-27T12:50:00+05:30",
+    "endsAt": "2026-09-27T15:24:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T10:50:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "INOX: Urvasi Complex",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000058",
+    "movieId": "a1000000-0000-0000-0000-000000000008",
+    "theatreId": "b1000000-0000-0000-0000-000000000006",
+    "screenId": "c1000000-0000-0000-0000-000000000022",
+    "startsAt": "2026-09-27T14:30:00+05:30",
+    "endsAt": "2026-09-27T16:28:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T12:30:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Secret Soldier",
+      "theatreName": "INOX: Urvasi Complex",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000059",
+    "movieId": "a1000000-0000-0000-0000-000000000010",
+    "theatreId": "b1000000-0000-0000-0000-000000000006",
+    "screenId": "c1000000-0000-0000-0000-000000000023",
+    "startsAt": "2026-09-27T14:45:00+05:30",
+    "endsAt": "2026-09-27T16:44:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T12:45:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Pithapuramlo Ala Modalaindi",
+      "theatreName": "INOX: Urvasi Complex",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000060",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000006",
+    "screenId": "c1000000-0000-0000-0000-000000000024",
+    "startsAt": "2026-09-27T16:00:00+05:30",
+    "endsAt": "2026-09-27T18:34:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T14:00:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "INOX: Urvasi Complex",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000061",
+    "movieId": "a1000000-0000-0000-0000-000000000002",
+    "theatreId": "b1000000-0000-0000-0000-000000000006",
+    "screenId": "c1000000-0000-0000-0000-000000000022",
+    "startsAt": "2026-09-27T17:05:00+05:30",
+    "endsAt": "2026-09-27T19:30:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T15:05:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Irumudi",
+      "theatreName": "INOX: Urvasi Complex",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000062",
+    "movieId": "a1000000-0000-0000-0000-000000000006",
+    "theatreId": "b1000000-0000-0000-0000-000000000006",
+    "screenId": "c1000000-0000-0000-0000-000000000023",
+    "startsAt": "2026-09-27T17:20:00+05:30",
+    "endsAt": "2026-09-27T19:05:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T15:20:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Resident Evil",
+      "theatreName": "INOX: Urvasi Complex",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000063",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000006",
+    "screenId": "c1000000-0000-0000-0000-000000000024",
+    "startsAt": "2026-09-27T19:10:00+05:30",
+    "endsAt": "2026-09-27T21:44:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T17:10:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "INOX: Urvasi Complex",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000064",
+    "movieId": "a1000000-0000-0000-0000-000000000006",
+    "theatreId": "b1000000-0000-0000-0000-000000000006",
+    "screenId": "c1000000-0000-0000-0000-000000000022",
+    "startsAt": "2026-09-27T19:50:00+05:30",
+    "endsAt": "2026-09-27T21:35:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T17:50:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Resident Evil",
+      "theatreName": "INOX: Urvasi Complex",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000065",
+    "movieId": "a1000000-0000-0000-0000-000000000005",
+    "theatreId": "b1000000-0000-0000-0000-000000000006",
+    "screenId": "c1000000-0000-0000-0000-000000000023",
+    "startsAt": "2026-09-27T20:15:00+05:30",
+    "endsAt": "2026-09-27T22:16:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T18:15:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Happy Journey",
+      "theatreName": "INOX: Urvasi Complex",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000066",
+    "movieId": "a1000000-0000-0000-0000-000000000003",
+    "theatreId": "b1000000-0000-0000-0000-000000000006",
+    "screenId": "c1000000-0000-0000-0000-000000000022",
+    "startsAt": "2026-09-27T22:00:00+05:30",
+    "endsAt": "2026-09-28T00:34:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T20:00:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mahendragiri Varahi",
+      "theatreName": "INOX: Urvasi Complex",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000067",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000006",
+    "screenId": "c1000000-0000-0000-0000-000000000024",
+    "startsAt": "2026-09-27T22:20:00+05:30",
+    "endsAt": "2026-09-28T00:54:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T20:20:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "INOX: Urvasi Complex",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000068",
+    "movieId": "a1000000-0000-0000-0000-000000000014",
+    "theatreId": "b1000000-0000-0000-0000-000000000006",
+    "screenId": "c1000000-0000-0000-0000-000000000023",
+    "startsAt": "2026-09-27T22:50:00+05:30",
+    "endsAt": "2026-09-28T00:55:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T20:50:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Okka Chuputho",
+      "theatreName": "INOX: Urvasi Complex",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000069",
+    "movieId": "a1000000-0000-0000-0000-000000000002",
+    "theatreId": "b1000000-0000-0000-0000-000000000008",
+    "screenId": "c1000000-0000-0000-0000-000000000027",
+    "startsAt": "2026-09-27T11:30:00+05:30",
+    "endsAt": "2026-09-27T13:55:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Irumudi",
+      "theatreName": "Swarna Multiplex",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000070",
+    "movieId": "a1000000-0000-0000-0000-000000000002",
+    "theatreId": "b1000000-0000-0000-0000-000000000008",
+    "screenId": "c1000000-0000-0000-0000-000000000027",
+    "startsAt": "2026-09-27T14:45:00+05:30",
+    "endsAt": "2026-09-27T17:10:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Irumudi",
+      "theatreName": "Swarna Multiplex",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000071",
+    "movieId": "a1000000-0000-0000-0000-000000000002",
+    "theatreId": "b1000000-0000-0000-0000-000000000008",
+    "screenId": "c1000000-0000-0000-0000-000000000027",
+    "startsAt": "2026-09-27T18:30:00+05:30",
+    "endsAt": "2026-09-27T20:55:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Irumudi",
+      "theatreName": "Swarna Multiplex",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000072",
+    "movieId": "a1000000-0000-0000-0000-000000000002",
+    "theatreId": "b1000000-0000-0000-0000-000000000008",
+    "screenId": "c1000000-0000-0000-0000-000000000027",
+    "startsAt": "2026-09-27T22:00:00+05:30",
+    "endsAt": "2026-09-28T00:25:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Irumudi",
+      "theatreName": "Swarna Multiplex",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000073",
+    "movieId": "a1000000-0000-0000-0000-000000000003",
+    "theatreId": "b1000000-0000-0000-0000-000000000008",
+    "screenId": "c1000000-0000-0000-0000-000000000028",
+    "startsAt": "2026-09-27T11:30:00+05:30",
+    "endsAt": "2026-09-27T14:04:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mahendragiri Varahi",
+      "theatreName": "Swarna Multiplex",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000074",
+    "movieId": "a1000000-0000-0000-0000-000000000003",
+    "theatreId": "b1000000-0000-0000-0000-000000000008",
+    "screenId": "c1000000-0000-0000-0000-000000000028",
+    "startsAt": "2026-09-27T14:45:00+05:30",
+    "endsAt": "2026-09-27T17:19:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mahendragiri Varahi",
+      "theatreName": "Swarna Multiplex",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000075",
+    "movieId": "a1000000-0000-0000-0000-000000000003",
+    "theatreId": "b1000000-0000-0000-0000-000000000008",
+    "screenId": "c1000000-0000-0000-0000-000000000028",
+    "startsAt": "2026-09-27T18:30:00+05:30",
+    "endsAt": "2026-09-27T21:04:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mahendragiri Varahi",
+      "theatreName": "Swarna Multiplex",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000076",
+    "movieId": "a1000000-0000-0000-0000-000000000003",
+    "theatreId": "b1000000-0000-0000-0000-000000000008",
+    "screenId": "c1000000-0000-0000-0000-000000000028",
+    "startsAt": "2026-09-27T22:00:00+05:30",
+    "endsAt": "2026-09-28T00:34:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mahendragiri Varahi",
+      "theatreName": "Swarna Multiplex",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000077",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000008",
+    "screenId": "c1000000-0000-0000-0000-000000000029",
+    "startsAt": "2026-09-27T11:30:00+05:30",
+    "endsAt": "2026-09-27T14:04:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "Swarna Multiplex",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000078",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000008",
+    "screenId": "c1000000-0000-0000-0000-000000000029",
+    "startsAt": "2026-09-27T14:45:00+05:30",
+    "endsAt": "2026-09-27T17:19:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "Swarna Multiplex",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000079",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000008",
+    "screenId": "c1000000-0000-0000-0000-000000000029",
+    "startsAt": "2026-09-27T18:30:00+05:30",
+    "endsAt": "2026-09-27T21:04:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "Swarna Multiplex",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000080",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000008",
+    "screenId": "c1000000-0000-0000-0000-000000000029",
+    "startsAt": "2026-09-27T22:00:00+05:30",
+    "endsAt": "2026-09-28T00:34:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "Swarna Multiplex",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000081",
+    "movieId": "a1000000-0000-0000-0000-000000000005",
+    "theatreId": "b1000000-0000-0000-0000-000000000005",
+    "screenId": "c1000000-0000-0000-0000-000000000018",
+    "startsAt": "2026-09-27T14:25:00+05:30",
+    "endsAt": "2026-09-27T16:26:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T12:25:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Happy Journey",
+      "theatreName": "PVR Ripples",
+      "screenName": "Audi 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000082",
+    "movieId": "a1000000-0000-0000-0000-000000000004",
+    "theatreId": "b1000000-0000-0000-0000-000000000005",
+    "screenId": "c1000000-0000-0000-0000-000000000019",
+    "startsAt": "2026-09-27T16:05:00+05:30",
+    "endsAt": "2026-09-27T18:40:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T14:05:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Bethlehem Kudumba Unit",
+      "theatreName": "PVR Ripples",
+      "screenName": "Audi 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000083",
+    "movieId": "a1000000-0000-0000-0000-000000000002",
+    "theatreId": "b1000000-0000-0000-0000-000000000005",
+    "screenId": "c1000000-0000-0000-0000-000000000018",
+    "startsAt": "2026-09-27T17:00:00+05:30",
+    "endsAt": "2026-09-27T19:25:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T15:00:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Irumudi",
+      "theatreName": "PVR Ripples",
+      "screenName": "Audi 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000084",
+    "movieId": "a1000000-0000-0000-0000-000000000006",
+    "theatreId": "b1000000-0000-0000-0000-000000000005",
+    "screenId": "c1000000-0000-0000-0000-000000000020",
+    "startsAt": "2026-09-27T17:20:00+05:30",
+    "endsAt": "2026-09-27T19:05:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T15:20:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Resident Evil",
+      "theatreName": "PVR Ripples",
+      "screenName": "Audi 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000085",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000005",
+    "screenId": "c1000000-0000-0000-0000-000000000019",
+    "startsAt": "2026-09-27T19:20:00+05:30",
+    "endsAt": "2026-09-27T21:54:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T17:20:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "PVR Ripples",
+      "screenName": "Audi 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000086",
+    "movieId": "a1000000-0000-0000-0000-000000000005",
+    "theatreId": "b1000000-0000-0000-0000-000000000005",
+    "screenId": "c1000000-0000-0000-0000-000000000018",
+    "startsAt": "2026-09-27T20:05:00+05:30",
+    "endsAt": "2026-09-27T22:06:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T18:05:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Happy Journey",
+      "theatreName": "PVR Ripples",
+      "screenName": "Audi 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000087",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000005",
+    "screenId": "c1000000-0000-0000-0000-000000000018",
+    "startsAt": "2026-09-27T22:30:00+05:30",
+    "endsAt": "2026-09-28T01:04:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T20:30:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "PVR Ripples",
+      "screenName": "Audi 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000088",
+    "movieId": "a1000000-0000-0000-0000-000000000006",
+    "theatreId": "b1000000-0000-0000-0000-000000000005",
+    "screenId": "c1000000-0000-0000-0000-000000000019",
+    "startsAt": "2026-09-27T22:50:00+05:30",
+    "endsAt": "2026-09-28T00:35:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T20:50:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Resident Evil",
+      "theatreName": "PVR Ripples",
+      "screenName": "Audi 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000089",
+    "movieId": "a1000000-0000-0000-0000-000000000005",
+    "theatreId": "b1000000-0000-0000-0000-000000000004",
+    "screenId": "c1000000-0000-0000-0000-000000000014",
+    "startsAt": "2026-09-27T10:05:00+05:30",
+    "endsAt": "2026-09-27T12:06:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T08:05:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Happy Journey",
+      "theatreName": "INOX: LEPL Icon",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000090",
+    "movieId": "a1000000-0000-0000-0000-000000000008",
+    "theatreId": "b1000000-0000-0000-0000-000000000004",
+    "screenId": "c1000000-0000-0000-0000-000000000014",
+    "startsAt": "2026-09-27T12:55:00+05:30",
+    "endsAt": "2026-09-27T14:53:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T10:55:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Secret Soldier",
+      "theatreName": "INOX: LEPL Icon",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000091",
+    "movieId": "a1000000-0000-0000-0000-000000000005",
+    "theatreId": "b1000000-0000-0000-0000-000000000004",
+    "screenId": "c1000000-0000-0000-0000-000000000014",
+    "startsAt": "2026-09-27T15:30:00+05:30",
+    "endsAt": "2026-09-27T17:31:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T13:30:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Happy Journey",
+      "theatreName": "INOX: LEPL Icon",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000092",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000004",
+    "screenId": "c1000000-0000-0000-0000-000000000015",
+    "startsAt": "2026-09-27T16:10:00+05:30",
+    "endsAt": "2026-09-27T18:44:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T14:10:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "INOX: LEPL Icon",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000093",
+    "movieId": "a1000000-0000-0000-0000-000000000002",
+    "theatreId": "b1000000-0000-0000-0000-000000000004",
+    "screenId": "c1000000-0000-0000-0000-000000000014",
+    "startsAt": "2026-09-27T18:45:00+05:30",
+    "endsAt": "2026-09-27T21:10:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T16:45:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Irumudi",
+      "theatreName": "INOX: LEPL Icon",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000094",
+    "movieId": "a1000000-0000-0000-0000-000000000005",
+    "theatreId": "b1000000-0000-0000-0000-000000000004",
+    "screenId": "c1000000-0000-0000-0000-000000000015",
+    "startsAt": "2026-09-27T20:15:00+05:30",
+    "endsAt": "2026-09-27T22:16:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T18:15:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Happy Journey",
+      "theatreName": "INOX: LEPL Icon",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000095",
+    "movieId": "a1000000-0000-0000-0000-000000000003",
+    "theatreId": "b1000000-0000-0000-0000-000000000004",
+    "screenId": "c1000000-0000-0000-0000-000000000014",
+    "startsAt": "2026-09-27T21:45:00+05:30",
+    "endsAt": "2026-09-28T00:19:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T19:45:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mahendragiri Varahi",
+      "theatreName": "INOX: LEPL Icon",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000096",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000004",
+    "screenId": "c1000000-0000-0000-0000-000000000016",
+    "startsAt": "2026-09-27T22:15:00+05:30",
+    "endsAt": "2026-09-28T00:49:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 175.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 250.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "CANCELLABLE",
+      "cancellationDeadline": "2026-09-27T20:15:00+05:30",
+      "sourceClassification": "VERIFIED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "INOX: LEPL Icon",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000097",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000007",
+    "screenId": "c1000000-0000-0000-0000-000000000025",
+    "startsAt": "2026-09-27T11:30:00+05:30",
+    "endsAt": "2026-09-27T14:04:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "G3 Raj Yuvraj",
+      "screenName": "Screen 1 - Raj",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000098",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000007",
+    "screenId": "c1000000-0000-0000-0000-000000000025",
+    "startsAt": "2026-09-27T14:45:00+05:30",
+    "endsAt": "2026-09-27T17:19:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "G3 Raj Yuvraj",
+      "screenName": "Screen 1 - Raj",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000099",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000007",
+    "screenId": "c1000000-0000-0000-0000-000000000025",
+    "startsAt": "2026-09-27T18:30:00+05:30",
+    "endsAt": "2026-09-27T21:04:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "G3 Raj Yuvraj",
+      "screenName": "Screen 1 - Raj",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000100",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000007",
+    "screenId": "c1000000-0000-0000-0000-000000000025",
+    "startsAt": "2026-09-27T22:00:00+05:30",
+    "endsAt": "2026-09-28T00:34:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "G3 Raj Yuvraj",
+      "screenName": "Screen 1 - Raj",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000101",
+    "movieId": "a1000000-0000-0000-0000-000000000003",
+    "theatreId": "b1000000-0000-0000-0000-000000000007",
+    "screenId": "c1000000-0000-0000-0000-000000000026",
+    "startsAt": "2026-09-27T11:30:00+05:30",
+    "endsAt": "2026-09-27T14:04:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mahendragiri Varahi",
+      "theatreName": "G3 Raj Yuvraj",
+      "screenName": "Screen 2 - Yuvraj",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000102",
+    "movieId": "a1000000-0000-0000-0000-000000000003",
+    "theatreId": "b1000000-0000-0000-0000-000000000007",
+    "screenId": "c1000000-0000-0000-0000-000000000026",
+    "startsAt": "2026-09-27T14:45:00+05:30",
+    "endsAt": "2026-09-27T17:19:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mahendragiri Varahi",
+      "theatreName": "G3 Raj Yuvraj",
+      "screenName": "Screen 2 - Yuvraj",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000103",
+    "movieId": "a1000000-0000-0000-0000-000000000003",
+    "theatreId": "b1000000-0000-0000-0000-000000000007",
+    "screenId": "c1000000-0000-0000-0000-000000000026",
+    "startsAt": "2026-09-27T18:30:00+05:30",
+    "endsAt": "2026-09-27T21:04:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mahendragiri Varahi",
+      "theatreName": "G3 Raj Yuvraj",
+      "screenName": "Screen 2 - Yuvraj",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000104",
+    "movieId": "a1000000-0000-0000-0000-000000000003",
+    "theatreId": "b1000000-0000-0000-0000-000000000007",
+    "screenId": "c1000000-0000-0000-0000-000000000026",
+    "startsAt": "2026-09-27T22:00:00+05:30",
+    "endsAt": "2026-09-28T00:34:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mahendragiri Varahi",
+      "theatreName": "G3 Raj Yuvraj",
+      "screenName": "Screen 2 - Yuvraj",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000105",
+    "movieId": "a1000000-0000-0000-0000-000000000005",
+    "theatreId": "b1000000-0000-0000-0000-000000000010",
+    "screenId": "c1000000-0000-0000-0000-000000000034",
+    "startsAt": "2026-09-27T14:15:00+05:30",
+    "endsAt": "2026-09-27T16:16:00+05:30",
+    "showFormat": "4K Dolby Atmos",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Happy Journey",
+      "theatreName": "Ram Cinemas, Gunadala",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000106",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000010",
+    "screenId": "c1000000-0000-0000-0000-000000000035",
+    "startsAt": "2026-09-27T14:30:00+05:30",
+    "endsAt": "2026-09-27T17:04:00+05:30",
+    "showFormat": "2D Dolby 7.1",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "Ram Cinemas, Gunadala",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000107",
+    "movieId": "a1000000-0000-0000-0000-000000000005",
+    "theatreId": "b1000000-0000-0000-0000-000000000010",
+    "screenId": "c1000000-0000-0000-0000-000000000034",
+    "startsAt": "2026-09-27T18:45:00+05:30",
+    "endsAt": "2026-09-27T20:46:00+05:30",
+    "showFormat": "4K Dolby Atmos",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Happy Journey",
+      "theatreName": "Ram Cinemas, Gunadala",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000108",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000010",
+    "screenId": "c1000000-0000-0000-0000-000000000034",
+    "startsAt": "2026-09-27T21:30:00+05:30",
+    "endsAt": "2026-09-28T00:04:00+05:30",
+    "showFormat": "4K Dolby Atmos",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "Ram Cinemas, Gunadala",
+      "screenName": "Screen 1",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000109",
+    "movieId": "a1000000-0000-0000-0000-000000000002",
+    "theatreId": "b1000000-0000-0000-0000-000000000010",
+    "screenId": "c1000000-0000-0000-0000-000000000035",
+    "startsAt": "2026-09-27T21:45:00+05:30",
+    "endsAt": "2026-09-28T00:10:00+05:30",
+    "showFormat": "2D Dolby 7.1",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 150.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 200.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 300.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Irumudi",
+      "theatreName": "Ram Cinemas, Gunadala",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000110",
+    "movieId": "a1000000-0000-0000-0000-000000000006",
+    "theatreId": "b1000000-0000-0000-0000-000000000009",
+    "screenId": "c1000000-0000-0000-0000-000000000030",
+    "startsAt": "2026-09-27T11:05:00+05:30",
+    "endsAt": "2026-09-27T12:50:00+05:30",
+    "showFormat": "4K Laser Dolby Atmos",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 160.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 230.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Resident Evil",
+      "theatreName": "ABR Cinemas Neo Screen X",
+      "screenName": "Screen 1 - Neo Screen X",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000111",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000009",
+    "screenId": "c1000000-0000-0000-0000-000000000031",
+    "startsAt": "2026-09-27T13:25:00+05:30",
+    "endsAt": "2026-09-27T15:59:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 160.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 230.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "ABR Cinemas Neo Screen X",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000112",
+    "movieId": "a1000000-0000-0000-0000-000000000006",
+    "theatreId": "b1000000-0000-0000-0000-000000000009",
+    "screenId": "c1000000-0000-0000-0000-000000000030",
+    "startsAt": "2026-09-27T16:25:00+05:30",
+    "endsAt": "2026-09-27T18:10:00+05:30",
+    "showFormat": "4K Laser Dolby Atmos",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 160.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 230.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Resident Evil",
+      "theatreName": "ABR Cinemas Neo Screen X",
+      "screenName": "Screen 1 - Neo Screen X",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000113",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000009",
+    "screenId": "c1000000-0000-0000-0000-000000000031",
+    "startsAt": "2026-09-27T16:45:00+05:30",
+    "endsAt": "2026-09-27T19:19:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 160.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 230.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "ABR Cinemas Neo Screen X",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000114",
+    "movieId": "a1000000-0000-0000-0000-000000000002",
+    "theatreId": "b1000000-0000-0000-0000-000000000009",
+    "screenId": "c1000000-0000-0000-0000-000000000032",
+    "startsAt": "2026-09-27T19:00:00+05:30",
+    "endsAt": "2026-09-27T21:25:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 160.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 230.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Irumudi",
+      "theatreName": "ABR Cinemas Neo Screen X",
+      "screenName": "Screen 3",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000115",
+    "movieId": "a1000000-0000-0000-0000-000000000006",
+    "theatreId": "b1000000-0000-0000-0000-000000000009",
+    "screenId": "c1000000-0000-0000-0000-000000000030",
+    "startsAt": "2026-09-27T22:00:00+05:30",
+    "endsAt": "2026-09-27T23:45:00+05:30",
+    "showFormat": "4K Laser Dolby Atmos",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 160.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 230.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Resident Evil",
+      "theatreName": "ABR Cinemas Neo Screen X",
+      "screenName": "Screen 1 - Neo Screen X",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  },
+  {
+    "showId": "d1000000-0000-0000-0000-000000000116",
+    "movieId": "a1000000-0000-0000-0000-000000000001",
+    "theatreId": "b1000000-0000-0000-0000-000000000009",
+    "screenId": "c1000000-0000-0000-0000-000000000031",
+    "startsAt": "2026-09-27T22:45:00+05:30",
+    "endsAt": "2026-09-28T01:19:00+05:30",
+    "showFormat": "2D",
+    "status": "SCHEDULED",
+    "pricing": [
+      {
+        "seatCategory": "REGULAR",
+        "amount": 160.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "PREMIUM",
+        "amount": 230.0,
+        "currency": "INR"
+      },
+      {
+        "seatCategory": "VIP",
+        "amount": 350.0,
+        "currency": "INR"
+      }
+    ],
+    "cancellationPolicy": {
+      "policyType": "NON_CANCELLABLE",
+      "cancellationDeadline": null,
+      "sourceClassification": "MODELED"
+    },
+    "metadata": {
+      "movieTitle": "Mandaadi",
+      "theatreName": "ABR Cinemas Neo Screen X",
+      "screenName": "Screen 2",
+      "sourceClassification": "VERIFIED_CURRENT_SHOWTIME",
+      "screenAssignmentClassification": "MODELED_SCREEN_ASSIGNMENT"
+    }
+  }
+]

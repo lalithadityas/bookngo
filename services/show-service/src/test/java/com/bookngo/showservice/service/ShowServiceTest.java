@@ -10,6 +10,7 @@ import java.util.UUID;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -346,5 +347,35 @@ class ShowServiceTest {
         assertNotNull(response);
         assertEquals(PolicyType.CANCELLABLE, response.getPolicyType());
         verify(operatorAuthorizationService).verifyOperatorAssignedToTheatre(theatreId, operatorId, false);
+    }
+
+    @Test
+    void getScreeningMovieIds_withUpcomingShows_returnsDistinctMovieIds() {
+        UUID theatre1 = UUID.randomUUID();
+        UUID theatre2 = UUID.randomUUID();
+        List<UUID> cityTheatres = List.of(theatre1, theatre2);
+
+        UUID movie1 = UUID.randomUUID();
+        UUID movie2 = UUID.randomUUID();
+
+        when(theatreServiceClient.getTheatreIdsByCity("Vijayawada")).thenReturn(cityTheatres);
+        when(showRepository.findDistinctMovieIdsByTheatreIdsAndStatusUpcoming(
+                eq(cityTheatres), eq(ShowStatus.SCHEDULED), any(OffsetDateTime.class)))
+                .thenReturn(List.of(movie1, movie2));
+
+        List<UUID> result = showService.getScreeningMovieIds("Vijayawada", true);
+
+        assertEquals(2, result.size());
+        assertEquals(movie1, result.get(0));
+        assertEquals(movie2, result.get(1));
+    }
+
+    @Test
+    void getScreeningMovieIds_noTheatresInCity_returnsEmptyList() {
+        when(theatreServiceClient.getTheatreIdsByCity("NonExistentCity")).thenReturn(List.of());
+
+        List<UUID> result = showService.getScreeningMovieIds("NonExistentCity", true);
+
+        assertTrue(result.isEmpty());
     }
 }

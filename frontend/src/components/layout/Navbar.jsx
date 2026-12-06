@@ -1,36 +1,36 @@
-import { useState } from 'react';
-import { Link, useNavigate, useLocation } from 'react-router';
+import { useEffect, useRef, useState } from 'react';
+import { Link, useLocation, useNavigate } from 'react-router';
 import {
-  MapPin,
-  Search,
-  Film,
-  Menu,
-  X,
   ChevronDown,
+  Film,
+  MapPin,
+  Menu,
+  Search,
+  X,
 } from 'lucide-react';
 import { useAuth } from '../../context/useAuth';
-import { Button } from '../ui/Button';
 import { AccountDrawer } from './AccountDrawer';
 
 const SUPPORTED_CITIES = [
   'Vijayawada',
-  'Hyderabad',
   'Bengaluru',
+  'Hyderabad',
   'Mumbai',
+  'Delhi',
   'Chennai',
-  'Delhi NCR',
 ];
 
 export function Navbar({ selectedCity = 'Vijayawada', onCityChange }) {
-  const { isAuthenticated, user } = useAuth();
+  const { isAuthenticated, user, isAdmin, isOperator } = useAuth();
   const [searchQuery, setSearchQuery] = useState('');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [accountDrawerOpen, setAccountDrawerOpen] = useState(false);
+  const searchInputRef = useRef(null);
   const navigate = useNavigate();
   const location = useLocation();
 
-  const handleSearchSubmit = (e) => {
-    e.preventDefault();
+  const handleSearchSubmit = (event) => {
+    event.preventDefault();
     if (searchQuery.trim()) {
       navigate(`/movies?title=${encodeURIComponent(searchQuery.trim())}`);
       setSearchQuery('');
@@ -38,198 +38,262 @@ export function Navbar({ selectedCity = 'Vijayawada', onCityChange }) {
     }
   };
 
+  useEffect(() => {
+    const handleShortcut = (event) => {
+      const target = event.target;
+      const isTyping =
+        target instanceof HTMLElement &&
+        (target.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName));
+
+      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
+        event.preventDefault();
+        searchInputRef.current?.focus();
+      } else if (
+        event.key === '/' &&
+        !isTyping &&
+        window.matchMedia('(min-width: 768px)').matches
+      ) {
+        event.preventDefault();
+        searchInputRef.current?.focus();
+      }
+    };
+
+    document.addEventListener('keydown', handleShortcut);
+    return () => document.removeEventListener('keydown', handleShortcut);
+  }, []);
+
   const displayName = user?.fullName || 'Customer';
   const displayInitials = displayName
-    ? displayName
-        .split(' ')
-        .map((n) => n[0])
-        .join('')
-        .slice(0, 2)
-        .toUpperCase()
-    : 'U';
+    .split(' ')
+    .map((part) => part[0])
+    .join('')
+    .slice(0, 2)
+    .toUpperCase();
+  const navLinks = [
+    { to: '/movies', label: 'Movies', active: location.pathname.startsWith('/movies') },
+    {
+      to: '/#availability',
+      label: 'Theatres',
+      active: location.pathname === '/' && location.hash === '#availability',
+    },
+    {
+      to: '/history',
+      label: 'My Bookings',
+      active: location.pathname.startsWith('/history'),
+    },
+  ];
 
-  const isMoviesActive = location.pathname.startsWith('/movies');
+  const renderNavLink = ({ to, label, active }) => (
+    <Link
+      key={label}
+      to={to}
+      aria-current={active ? 'page' : undefined}
+      onClick={() => setMobileMenuOpen(false)}
+      className={`group relative whitespace-nowrap py-2 text-xs font-medium transition-colors cinema-transition ${
+        active ? 'text-white' : 'text-[#A1A6B8] hover:text-white'
+      }`}
+    >
+      {label}
+      <span
+        className={`absolute inset-x-0 -bottom-1 h-0.5 origin-left rounded-full bg-[#E50914] transition-transform duration-300 cinema-transition ${
+          active ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'
+        }`}
+      />
+    </Link>
+  );
+
+  const renderPortalLinks = (isMobile = false) => (
+    <>
+      {isAdmin && (
+        <Link
+          to="/admin/dashboard"
+          onClick={() => isMobile && setMobileMenuOpen(false)}
+          className={isMobile
+            ? 'rounded-xl px-3 py-2.5 text-xs font-semibold text-[#A1A6B8] transition hover:bg-white/[0.05] hover:text-white'
+            : 'hidden whitespace-nowrap rounded-full border border-white/[0.08] px-2.5 py-1.5 text-[10px] font-semibold text-[#A1A6B8] transition hover:border-red-500/30 hover:text-white lg:inline-flex'}
+        >
+          Admin
+        </Link>
+      )}
+      {isOperator && !isAdmin && (
+        <Link
+          to="/operator/dashboard"
+          onClick={() => isMobile && setMobileMenuOpen(false)}
+          className={isMobile
+            ? 'rounded-xl px-3 py-2.5 text-xs font-semibold text-[#A1A6B8] transition hover:bg-white/[0.05] hover:text-white'
+            : 'hidden whitespace-nowrap rounded-full border border-white/[0.08] px-2.5 py-1.5 text-[10px] font-semibold text-[#A1A6B8] transition hover:border-red-500/30 hover:text-white xl:inline-flex'}
+        >
+          Operator
+        </Link>
+      )}
+    </>
+  );
 
   return (
     <>
-      <header className="sticky top-0 z-40 bg-slate-950/95 backdrop-blur-md border-b border-slate-800/70 shadow-lg">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-14 sm:h-16 gap-4">
-            {/* Left: Brand & City Selector */}
-            <div className="flex items-center gap-3 sm:gap-4 shrink-0">
-              <Link to="/" className="flex items-center gap-2 group shrink-0">
-                <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-red-600 to-red-700 flex items-center justify-center shadow-md shadow-red-600/30 group-hover:from-red-500 group-hover:to-red-600 transition border border-red-500/30">
-                  <Film className="w-4 h-4 text-white" />
-                </div>
-                <span className="text-xl font-black tracking-tight text-white flex items-center font-heading">
-                  BookNGo<span className="text-red-500">.</span>
-                </span>
-              </Link>
+      <header className="sticky top-0 z-50 h-16 border-b border-white/[0.06] bg-[#060608]/80 text-white backdrop-blur-xl">
+        <div className="mx-auto flex h-full max-w-[1600px] items-center gap-3 px-4 sm:gap-5 sm:px-6 lg:px-8">
+          <div className="flex shrink-0 items-center gap-3 sm:gap-4">
+            <Link to="/" className="group inline-flex items-center gap-2.5">
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-red-500/30 bg-gradient-to-br from-red-600 to-red-800 text-white shadow-[0_4px_18px_rgba(229,9,20,0.24)] transition-transform duration-300 cinema-transition group-hover:scale-105">
+                <Film className="h-[18px] w-[18px]" />
+              </span>
+              <span className="hidden text-[19px] font-extrabold tracking-[-0.04em] sm:inline-flex">
+                BookNGo<span className="text-[#E50914]">.</span>
+              </span>
+            </Link>
 
-              {/* City Selector */}
-              <div className="hidden sm:flex items-center gap-1.5 text-xs text-slate-300 bg-slate-900/90 border border-slate-800/90 px-3 py-1.5 rounded-xl hover:border-slate-700 transition">
-                <MapPin className="w-3.5 h-3.5 text-red-500 shrink-0" />
-                <select
-                  value={selectedCity}
-                  onChange={(e) => onCityChange && onCityChange(e.target.value)}
-                  className="bg-transparent text-slate-200 font-semibold text-xs focus:outline-none cursor-pointer pr-1"
-                  aria-label="Select City"
-                >
-                  {SUPPORTED_CITIES.map((city) => (
-                    <option key={city} value={city} className="bg-slate-900 text-slate-200">
-                      {city}
-                    </option>
-                  ))}
-                </select>
-              </div>
-            </div>
-
-            {/* Center: Search Bar (Desktop) */}
-            <form
-              onSubmit={handleSearchSubmit}
-              className="hidden md:flex flex-1 max-w-sm lg:max-w-md mx-auto relative"
-            >
-              <div className="relative w-full">
-                <input
-                  type="text"
-                  placeholder="Search movies, languages, or titles..."
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full bg-slate-900/80 border border-slate-800 rounded-xl pl-9 pr-4 py-1.5 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-1 focus:ring-red-500 focus:border-red-500/80 transition"
-                />
-                <Search className="w-4 h-4 text-slate-500 absolute left-3 top-2" />
-              </div>
-            </form>
-
-            {/* Right: Movies Link & Profile / Sign In */}
-            <div className="hidden sm:flex items-center gap-3 shrink-0">
-              <Link
-                to="/movies"
-                className={`text-xs font-semibold transition px-3 py-1.5 rounded-xl ${
-                  isMoviesActive
-                    ? 'bg-red-600/15 text-red-400 border border-red-500/30'
-                    : 'text-slate-300 hover:text-white hover:bg-slate-900/80'
-                }`}
+            <div className="hidden items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-1.5 transition-colors cinema-transition hover:bg-white/[0.08] sm:flex">
+              <MapPin className="h-3.5 w-3.5 text-[#A1A6B8]" />
+              <span className="relative flex h-2 w-2">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-red-500/60" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-[#E50914]" />
+              </span>
+              <select
+                value={selectedCity}
+                onChange={(event) => onCityChange?.(event.target.value)}
+                aria-label="Select your city"
+                className="max-w-[108px] cursor-pointer appearance-none bg-transparent pr-0.5 text-xs font-medium text-white outline-none"
               >
-                Movies
-              </Link>
-
-              {isAuthenticated ? (
-                /* Authenticated Profile Trigger */
-                <button
-                  onClick={() => setAccountDrawerOpen(true)}
-                  className="flex items-center gap-2 pl-2 pr-3 py-1 rounded-full bg-slate-900 hover:bg-slate-800 border border-slate-800 hover:border-slate-700 transition cursor-pointer group"
-                  aria-label="Open Account Menu"
-                >
-                  <div className="w-7 h-7 rounded-full bg-gradient-to-br from-red-600 to-red-800 flex items-center justify-center text-white text-xs font-black shadow-sm shadow-red-600/30">
-                    {displayInitials}
-                  </div>
-                  <span className="text-xs font-semibold text-slate-200 group-hover:text-white max-w-[110px] truncate">
-                    {user?.fullName || 'Profile'}
-                  </span>
-                  <ChevronDown className="w-3.5 h-3.5 text-slate-400 group-hover:text-slate-200 transition-transform" />
-                </button>
-              ) : (
-                /* Unauthenticated Sign In */
-                <Link to="/login">
-                  <Button variant="primary" size="sm" className="font-bold px-4 text-xs h-8">
-                    Sign In
-                  </Button>
-                </Link>
-              )}
-            </div>
-
-            {/* Mobile Actions */}
-            <div className="flex sm:hidden items-center gap-2">
-              {isAuthenticated && (
-                <button
-                  onClick={() => setAccountDrawerOpen(true)}
-                  className="w-7 h-7 rounded-full bg-red-600 flex items-center justify-center text-white text-xs font-bold shadow"
-                  aria-label="Open Account Menu"
-                >
-                  {displayInitials}
-                </button>
-              )}
-
-              <button
-                onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                className="p-1.5 rounded-xl text-slate-400 hover:text-white hover:bg-slate-900 focus:outline-none"
-                aria-label="Toggle Navigation Menu"
-              >
-                {mobileMenuOpen ? (
-                  <X className="w-5 h-5" />
-                ) : (
-                  <Menu className="w-5 h-5" />
-                )}
-              </button>
+                {SUPPORTED_CITIES.map((city) => (
+                  <option key={city} value={city} className="bg-[#0F1015] text-white">
+                    {city}
+                  </option>
+                ))}
+              </select>
+              <ChevronDown className="h-3 w-3 text-[#64697D]" />
             </div>
           </div>
 
-          {/* Mobile Menu Dropdown */}
-          {mobileMenuOpen && (
-            <div className="sm:hidden border-t border-slate-800/80 py-3 space-y-3">
-              <form onSubmit={handleSearchSubmit} className="relative">
-                <input
-                  type="text"
-                  placeholder="Search movies..."
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full bg-slate-900 border border-slate-800 rounded-xl pl-9 pr-4 py-2 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-1 focus:ring-red-500"
-                />
-                <Search className="w-4 h-4 text-slate-500 absolute left-3 top-2.5" />
-              </form>
+          <form
+            onSubmit={handleSearchSubmit}
+            role="search"
+            className="relative mx-auto hidden w-full max-w-md flex-1 items-center md:flex"
+          >
+            <Search className="pointer-events-none absolute left-4 h-4 w-4 text-[#64697D]" />
+            <input
+              ref={searchInputRef}
+              type="search"
+              placeholder="Search movies, languages..."
+              value={searchQuery}
+              onChange={(event) => setSearchQuery(event.target.value)}
+              aria-label="Search movies and languages"
+              className="h-10 w-full rounded-full border border-white/[0.08] bg-[#111218] pl-11 pr-16 text-xs text-white outline-none transition-all cinema-transition placeholder:text-[#64697D] focus:border-red-500/50 focus:shadow-[0_0_20px_rgba(229,9,20,0.15)]"
+            />
+            <kbd className="pointer-events-none absolute right-3 rounded-md border border-white/[0.08] bg-white/[0.04] px-1.5 py-0.5 font-metadata text-[9px] text-[#64697D]">
+              ⌘K /
+            </kbd>
+          </form>
 
-              <div className="flex items-center justify-between text-xs text-slate-300 py-1">
-                <span className="flex items-center gap-1.5">
-                  <MapPin className="w-3.5 h-3.5 text-red-500" />
-                  City:
+          <nav aria-label="Main navigation" className="ml-auto hidden items-center gap-5 lg:flex">
+            {navLinks.map(renderNavLink)}
+          </nav>
+
+          <div className="hidden shrink-0 items-center gap-2 lg:flex">
+            {renderPortalLinks()}
+            {isAuthenticated ? (
+              <button
+                type="button"
+                onClick={() => setAccountDrawerOpen(true)}
+                aria-label="Open account menu"
+                className="group inline-flex h-9 items-center gap-2 rounded-full border border-white/[0.08] bg-white/[0.04] pl-1 pr-3 transition-colors cinema-transition hover:border-white/[0.14] hover:bg-white/[0.08]"
+              >
+                <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#E50914] text-[10px] font-bold text-white">
+                  {displayInitials}
                 </span>
-                <select
-                  value={selectedCity}
-                  onChange={(e) => onCityChange && onCityChange(e.target.value)}
-                  className="bg-slate-900 border border-slate-800 text-slate-200 rounded-lg px-2 py-1 font-medium text-xs"
-                >
-                  {SUPPORTED_CITIES.map((city) => (
-                    <option key={city} value={city}>
-                      {city}
-                    </option>
-                  ))}
-                </select>
-              </div>
+                <span className="max-w-[90px] truncate text-xs font-medium text-[#A1A6B8] group-hover:text-white">
+                  {user?.fullName || 'Account'}
+                </span>
+                <ChevronDown className="h-3 w-3 text-[#64697D]" />
+              </button>
+            ) : (
+              <Link
+                to="/login"
+                className="inline-flex h-9 items-center justify-center rounded-full bg-[#E50914] px-5 text-xs font-semibold text-white shadow-[0_4px_14px_rgba(229,9,20,0.4)] transition-all cinema-transition hover:-translate-y-0.5 hover:bg-[#ff1e29] hover:shadow-[0_6px_20px_rgba(229,9,20,0.48)]"
+              >
+                Sign In
+              </Link>
+            )}
+          </div>
 
-              <div className="pt-1 flex flex-col gap-1.5">
-                <Link
-                  to="/movies"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="text-xs font-semibold text-slate-200 hover:text-white py-1.5 px-2 rounded-lg hover:bg-slate-900"
-                >
-                  Browse Movies
-                </Link>
-
-                {isAuthenticated ? (
-                  <button
-                    onClick={() => {
-                      setMobileMenuOpen(false);
-                      setAccountDrawerOpen(true);
-                    }}
-                    className="text-left text-xs font-semibold text-slate-200 hover:text-white py-1.5 px-2 rounded-lg hover:bg-slate-900"
-                  >
-                    My Account &amp; Bookings
-                  </button>
-                ) : (
-                  <Link to="/login" onClick={() => setMobileMenuOpen(false)}>
-                    <Button variant="primary" size="sm" className="w-full mt-1 text-xs">
-                      Sign In
-                    </Button>
-                  </Link>
-                )}
-              </div>
-            </div>
-          )}
+          <div className="ml-auto flex shrink-0 items-center gap-2 lg:hidden">
+            {isAuthenticated ? (
+              <button
+                type="button"
+                onClick={() => setAccountDrawerOpen(true)}
+                aria-label="Open account menu"
+                className="flex h-8 w-8 items-center justify-center rounded-full bg-[#E50914] text-[10px] font-bold text-white"
+              >
+                {displayInitials}
+              </button>
+            ) : (
+              <Link
+                to="/login"
+                className="rounded-full bg-[#E50914] px-3.5 py-2 text-[11px] font-semibold text-white shadow-[0_4px_14px_rgba(229,9,20,0.3)] sm:hidden"
+              >
+                Sign In
+              </Link>
+            )}
+            <button
+              type="button"
+              onClick={() => setMobileMenuOpen((open) => !open)}
+              aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+              aria-expanded={mobileMenuOpen}
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-white/[0.08] text-[#A1A6B8] transition-colors hover:bg-white/[0.06] hover:text-white"
+            >
+              {mobileMenuOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
+            </button>
+          </div>
         </div>
+
+        {mobileMenuOpen && (
+          <div className="absolute inset-x-0 top-[calc(100%-1px)] border-b border-white/[0.07] bg-[#0F1015]/95 p-4 shadow-2xl shadow-black/50 backdrop-blur-xl lg:hidden">
+            <form onSubmit={handleSearchSubmit} role="search" className="relative mb-4 md:hidden">
+              <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#64697D]" />
+              <input
+                type="search"
+                placeholder="Search movies..."
+                value={searchQuery}
+                onChange={(event) => setSearchQuery(event.target.value)}
+                aria-label="Search movies"
+                className="h-10 w-full rounded-full border border-white/[0.08] bg-[#111218] pl-10 pr-4 text-xs text-white outline-none focus:border-red-500/50"
+              />
+            </form>
+
+            <label className="mb-3 flex items-center justify-between rounded-xl border border-white/[0.06] bg-white/[0.03] px-3 py-2.5 text-xs text-[#A1A6B8] sm:hidden">
+              <span className="flex items-center gap-2"><MapPin className="h-3.5 w-3.5 text-red-400" />City</span>
+              <select
+                value={selectedCity}
+                onChange={(event) => onCityChange?.(event.target.value)}
+                aria-label="Select your city"
+                className="max-w-[150px] bg-transparent text-right text-xs text-white outline-none"
+              >
+                {SUPPORTED_CITIES.map((city) => (
+                  <option key={city} value={city} className="bg-[#0F1015] text-white">{city}</option>
+                ))}
+              </select>
+            </label>
+
+            <nav aria-label="Mobile navigation" className="grid gap-1">
+              {navLinks.map(({ to, label, active }) => (
+                <Link
+                  key={label}
+                  to={to}
+                  onClick={() => setMobileMenuOpen(false)}
+                  aria-current={active ? 'page' : undefined}
+                  className={`rounded-xl px-3 py-2.5 text-xs font-medium transition-colors ${
+                    active ? 'bg-red-600/10 text-red-400' : 'text-[#A1A6B8] hover:bg-white/[0.05] hover:text-white'
+                  }`}
+                >
+                  {label}
+                </Link>
+              ))}
+              {renderPortalLinks(true)}
+            </nav>
+          </div>
+        )}
       </header>
 
-      {/* Account Slide-Over Drawer */}
       <AccountDrawer
         isOpen={accountDrawerOpen}
         onClose={() => setAccountDrawerOpen(false)}

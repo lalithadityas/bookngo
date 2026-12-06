@@ -27,4 +27,18 @@ public interface ShowRepository extends JpaRepository<Show, UUID>, JpaSpecificat
             @Param("status") ShowStatus status,
             @Param("startsAt") OffsetDateTime startsAt,
             @Param("endsAt") OffsetDateTime endsAt);
+
+    @Query("SELECT DISTINCT s.movieId FROM Show s WHERE s.theatreId IN :theatreIds " +
+           "AND s.status = :status " +
+           "AND s.endsAt >= :fromTime")
+    List<UUID> findDistinctMovieIdsByTheatreIdsAndStatusUpcoming(
+            @Param("theatreIds") List<UUID> theatreIds,
+            @Param("status") ShowStatus status,
+            @Param("fromTime") OffsetDateTime fromTime);
+
+    @Query("SELECT DISTINCT s.movieId FROM Show s WHERE s.theatreId IN :theatreIds " +
+           "AND s.status = :status")
+    List<UUID> findDistinctMovieIdsByTheatreIdsAndStatus(
+            @Param("theatreIds") List<UUID> theatreIds,
+            @Param("status") ShowStatus status);
 }

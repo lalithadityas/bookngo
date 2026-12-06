@@ -2,6 +2,7 @@ package com.bookngo.movieservice.repository;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.UUID;
 
 import org.springframework.data.jpa.domain.Specification;
 
@@ -16,8 +17,24 @@ public class MovieSpecification {
     }
 
     public static Specification<Movie> filterBy(String title, String language, String genre, String status) {
+        return filterBy(null, title, language, genre, status, null);
+    }
+
+    public static Specification<Movie> filterBy(List<UUID> ids, String title, String language, String genre, String status) {
+        return filterBy(ids, title, language, genre, status, null);
+    }
+
+    public static Specification<Movie> filterBy(List<UUID> ids, String title, String language, String genre, String status, String city) {
         return (root, query, cb) -> {
             List<Predicate> predicates = new ArrayList<>();
+
+            if (ids != null) {
+                if (ids.isEmpty()) {
+                    predicates.add(cb.disjunction());
+                } else {
+                    predicates.add(root.get("movieId").in(ids));
+                }
+            }
 
             if (title != null && !title.trim().isEmpty()) {
                 predicates.add(cb.like(cb.lower(root.get("title")), "%" + title.trim().toLowerCase() + "%"));
@@ -27,13 +44,10 @@ public class MovieSpecification {
                 predicates.add(cb.equal(cb.lower(root.get("language")), language.trim().toLowerCase()));
             }
 
-            if (genre != null && !genre.trim().isEmpty()) {
-                // In genres JSON string array like ["Action", "Sci-Fi"], check case-insensitive match
-                predicates.add(cb.like(cb.lower(root.get("genres")), "%\"" + genre.trim().toLowerCase() + "\"%"));
-            }
-
-            // Status filter: defaults to ACTIVE if not supplied or blank
-            if (status != null && !status.trim().isEmpty()) {
+            // Status filter: defaults to ACTIVE if not supplied or blank; ALL returns all statuses
+            if (status != null && "ALL".equalsIgnoreCase(status.trim())) {
+                // No status predicate needed: match all movies
+            } else if (status != null && !status.trim().isEmpty()) {
                 try {
                     MovieStatus movieStatus = MovieStatus.valueOf(status.trim().toUpperCase());
                     predicates.add(cb.equal(root.get("status"), movieStatus));

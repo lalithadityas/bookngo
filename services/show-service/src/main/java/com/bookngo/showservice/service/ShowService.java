@@ -110,6 +110,26 @@ public class ShowService {
     }
 
     @Transactional(readOnly = true)
+    public List<UUID> getScreeningMovieIds(String city, boolean upcomingOnly) {
+        String targetCity = (city != null && !city.trim().isEmpty()) ? city.trim() : "Vijayawada";
+        List<UUID> cityTheatreIds = theatreServiceClient.getTheatreIdsByCity(targetCity);
+        if (cityTheatreIds == null || cityTheatreIds.isEmpty()) {
+            return Collections.emptyList();
+        }
+
+        if (upcomingOnly) {
+            return showRepository.findDistinctMovieIdsByTheatreIdsAndStatusUpcoming(
+                    cityTheatreIds,
+                    ShowStatus.SCHEDULED,
+                    OffsetDateTime.now());
+        } else {
+            return showRepository.findDistinctMovieIdsByTheatreIdsAndStatus(
+                    cityTheatreIds,
+                    ShowStatus.SCHEDULED);
+        }
+    }
+
+    @Transactional(readOnly = true)
     public ShowResponse getShowById(UUID showId) {
         Show show = findShowOrThrow(showId);
         return toShowResponse(show);

@@ -28,12 +28,12 @@ export function LoginPage() {
   // If already authenticated, redirect
   useEffect(() => {
     if (isAuthenticated) {
-      if (returnUrl && returnUrl !== '/') {
-        navigate(returnUrl, { replace: true });
-      } else if (isAdmin) {
-        navigate('/admin', { replace: true });
+      if (isAdmin) {
+        navigate('/admin/dashboard', { replace: true });
       } else if (isOperator) {
-        navigate('/operator', { replace: true });
+        navigate('/operator/dashboard', { replace: true });
+      } else if (returnUrl && returnUrl !== '/') {
+        navigate(returnUrl, { replace: true });
       } else {
         navigate('/', { replace: true });
       }
@@ -104,11 +104,11 @@ export function LoginPage() {
       const res = await loginPassword(username.trim(), password);
       const roles = res?.user?.roles || [];
       if (roles.includes('ADMIN')) {
-        navigate('/admin', { replace: true });
+        navigate('/admin/dashboard', { replace: true });
       } else if (roles.includes('THEATRE_OPERATOR')) {
-        navigate('/operator', { replace: true });
+        navigate('/operator/dashboard', { replace: true });
       } else {
-        navigate(returnUrl, { replace: true });
+        navigate(returnUrl || '/', { replace: true });
       }
     } catch (err) {
       setErrorMessage(err.message || 'Authentication failed. Please verify credentials.');
